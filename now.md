@@ -31,6 +31,8 @@ The Editor's picks and findings for the home: Editor a1fa398, lets/home-picks.js
 
 Dinis, this session, about 11:36 UTC: "yes, publish the picks and findings now". Told cl-6.dev (ship on), cl-6.security (check the generated list), cl-6.editor (record for cl-6.abp and cl-6.decisions).
 
+Dinis in cl-6.editor's session, 11:38Z (read at source): "(we need a map that shows this in action)". A Play control (W01 to the week in progress, about a second a week, coverage arriving) briefed straight to cl-6.dev, the designer's session being idle; a follow-up if it would hold the release. cl-6.security passed home-picks.json at Editor a1fa398 byte for byte (11:38Z); the build copies that file.
+
 ## Waiting
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.
