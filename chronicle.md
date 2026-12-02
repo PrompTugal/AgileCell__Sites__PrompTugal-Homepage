@@ -27,3 +27,4 @@
 - 2 Dec 11:21 UTC: Dinis: "video is out now ... we really need to fix the home page, since we are about to get more visits". H4 build brief to cl-6.dev.
 - 2 Dec 11:23 UTC: Dinis: show the data and the quality of our research on the home; the showreel is on YouTube (7il8pK2gzaw), embed with a no-origin iframe. Briefs to cl-6.dev, cl-6.security, cl-6.editor.
 - 2 Dec ~11:36 UTC: Dinis: "yes, publish the picks and findings now". cl-6.dev ships them on; security checks the list.
+- 2 Dec ~11:50 UTC: Dinis: a cl-6.site for the rest of the site; this cell the home only. Asked cl-6.maestro to start it.
