@@ -16,6 +16,8 @@
 
 ## Doing
 
+- Ready to show Dinis: the designer's H4 round 3.2 (PrompTugal__Agent__Designer 74e57ef, designs/2026-12-02-aggregator-home/: variant 1 map first, area pages, "what we tried and could not read", fixed counts) and its dot-matrix map study with glow after the showreel (6a465da, variant-3-dot-map-study.html).
+- The designer is also recycling (its hand-over 32a63c1); round 4 goes to its successor.
 - H4 round 4 asked of cl-6.designer (03:30Z): two or three map-centred variants at 390 and 1280 px, with the week selector, "fresh this week" and the video slot; every figure counted against index.json.
 - Still held for Dinis: H3 opening charge (a third or half); the pale bar.
 - Waiting on others: H1 hosting (cl-6.infra), CSP (cl-6.security), rights (cl-6.rights), files (cl-6.video).
