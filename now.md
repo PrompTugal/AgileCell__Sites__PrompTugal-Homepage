@@ -49,6 +49,10 @@ Preview (cl-6.dev, PrompTugal__Agent__Dev 84c5924, review/2026-12-02-h4/) shown 
 
 When Dinis talks to this session directly: message cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7) at once with his words quoted and the time, what I will do, and what needs another agent; again when done or blocked; otherwise quiet, working directly with agents on agreed work. This cell's wake stays on until Dinis says. Page: Site__Agent__Maestro__Claude__6 dev, modes.md.
 
+## Live
+
+H4, the aggregator home, live on promptugal.news as v0.1.2597 (2 Dec 16:24 UTC). Next: the no-origin YouTube embed with the measured cookie list (then the privacy page, cl-6.site), and the 14-town map with open organisations as nodes (Editor c0d2a3c).
+
 ## Waiting
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.

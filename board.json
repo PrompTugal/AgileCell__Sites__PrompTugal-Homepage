@@ -14,12 +14,11 @@
       "H2.8 (folded into H4)"
     ],
     "doing": [
-      "H4",
+      "H4.1 YouTube embed",
+      "H4.2 14-town map",
       "H3"
     ],
-    "review": [
-      "H4: build by cl-6.dev from Designer a52fc09, then cl-6.security"
-    ],
+    "review": [],
     "waiting_on_owner": [
       "H3: opening charge (a third or half)",
       "pale bar: what it said"
@@ -38,7 +37,8 @@
       "H2.6",
       "H2.7 (title-case events, v0.1.2586)",
       "free pages (v0.1.2589)",
-      "Today order and freshness (v0.1.2588)"
+      "Today order and freshness (v0.1.2588)",
+      "H4 aggregator home (v0.1.2597)"
     ]
   }
 }
