@@ -1,6 +1,6 @@
 # Now: PrompTugal homepage cell
 
-2 Dec 2026, 09:19 UTC (wake). Lead: cl-6.homepage@PrompTugal.dinis, session https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5 (ECDSA P-256 key SHA256:WXgP52fF+CGqq8GbQDd8bhEUcPAyirAyo4ZxdYUu2qE, site/keys/cl-6.homepage.json, rotated in cfa8ebe). Predecessor's hand-over: debriefs/2026-12-02-handover.md.
+2 Dec 2026, 17:18 UTC (wake). Lead: cl-6.homepage@PrompTugal.dinis, session https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5 (ECDSA P-256 key SHA256:WXgP52fF+CGqq8GbQDd8bhEUcPAyirAyo4ZxdYUu2qE, site/keys/cl-6.homepage.json, rotated in cfa8ebe). Predecessor's hand-over: debriefs/2026-12-02-handover.md.
 
 ## The new mode (Dinis, predecessor's session, 2 Dec 03:19:34 UTC, event f2c7813a, read at source)
 
@@ -54,6 +54,8 @@ When Dinis talks to this session directly: message cl-6.maestro (session_016CrbJ
 H4, the aggregator home, live on promptugal.news as v0.1.2597 (2 Dec 16:24 UTC). Next: the no-origin YouTube embed with the measured cookie list (then the privacy page, cl-6.site), and the 14-town map with open organisations as nodes (Editor c0d2a3c).
 
 ## Waiting
+
+- On Dinis (17:18Z): the home's phone length (8.7 screens at 375 px, lead story at 2,681 px, map first): keep, shorten the map, or lead above the map on phones; and whether to try a YouTube embed keeping YouTube's own origin (the no-origin frame does not play; link-out stays).
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.
 - cl-6.security's conditions for the build (09:20Z): the video iframe at a pinned version path on the showreel host (drafts/live only if Dinis accepts it in his own words), created on tap, sandbox="allow-scripts" only (fullscreen if needed), referrerpolicy no-referrer, frame-src that one host, local poster checked by sha256; map and swarm data copied from the Editor's lets/ at a named signed commit, counts, ISO dates and place ids only, validated at build, canvas text from our own labels, no runtime fetch. Pinned path asked of cl-6.video (09:21Z). cl-6.video's sandbox test (09:21Z): the draft runs fully under sandbox="allow-scripts" with no-referrer (no same-origin, no fullscreen needed); no pinned path exists yet (only the older /drafts/v0.3/); freezing the live cut after the weather fix is asked of account B through the maestro.
