@@ -17,7 +17,9 @@
       "H4",
       "H3"
     ],
-    "review": [],
+    "review": [
+      "H4: build by cl-6.dev from Designer a52fc09, then cl-6.security"
+    ],
     "waiting_on_owner": [
       "H3: opening charge (a third or half)",
       "pale bar: what it said"

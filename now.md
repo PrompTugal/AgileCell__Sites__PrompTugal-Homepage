@@ -19,6 +19,10 @@ Dinis, this session, about 03:41 UTC: "mark a note for the places that we still 
 
 4a dots with the beeswarm by day below; Dinis's three place states read from state_by_week (before_coverage inside "no data yet", labelled, hatched in the swarm); Coming up from the 12 real upcoming items (no titles or links); places still to source with the six planned towns; the showreel draft behind "Play the draft", poster v0.5 (sha256 checked), iframe only on tap. 4.3 phone screens, 2.8 at 1280 px. Round 5.3 (Designer dad5da9, a52fc09): Coming up to this week and next (8 lines, "and 4 later"), Covilhã spelt. The file for Dinis: variant-5-dots-and-swarm.html at a52fc09.
 
+## Go (Dinis, this session, 11:21 UTC)
+
+"ok, video is out now, so we really need to fix the home page, since we are about to get more visits". Build brief H4 sent to cl-6.dev (11:23Z): the aggregator from Designer a52fc09 under cl-6.security's conditions; if the video path is not settled, ship the rest with the poster and a "coming" label, then a one-line iframe patch. The showreel's own site (v0.1.56, 11:22Z) still says "No version approved yet"; asked Dinis where the video is out.
+
 ## Waiting
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.

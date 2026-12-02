@@ -24,3 +24,4 @@
 - 2 Dec 03:40 UTC: Dinis chose 4a dots, a beeswarm to try too, and the week in progress as 'fresh this week'. Round 5 asked of cl-6.designer.
 - 2 Dec 03:41 UTC: Dinis asked for a note of the places still to source, three place states on the map (no data yet, no data this week, data), and the showreel draft in the video slot. Note written; round 5 widened.
 - 2 Dec 09:18 UTC (wake): no new work from the designer, Editor or video cell since 03:50; site releases v0.1.2593 to 2595 were stories, not the home. H4 round 5.3 (Designer a52fc09) waits on Dinis's go to build; advance notice of the video slot's frame-src sent to cl-6.security.
+- 2 Dec 11:21 UTC: Dinis: "video is out now ... we really need to fix the home page, since we are about to get more visits". H4 build brief to cl-6.dev.
