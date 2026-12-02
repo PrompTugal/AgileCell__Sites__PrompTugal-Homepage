@@ -15,6 +15,10 @@
 
 Dinis, this session, about 03:41 UTC: "mark a note for the places that we still need to go and get data ... three modes: the places we have not got data from, the places where there's no data this particular week, and the place where we have data. And yes, add the draft one, because it's just about to be close to final." The note: notes/2026-12-02-places-to-source.md. The three place states and the showreel draft (labelled Draft, loaded on tap) go into round 5; the URL, poster and hosts asked of cl-6.video.
 
+## H4 now: round 5.2 (Designer a9e7c84, on the Editor's 5cf600b), checked by the lead
+
+4a dots with the beeswarm by day below; Dinis's three place states read from state_by_week (before_coverage inside "no data yet", labelled, hatched in the swarm); Coming up from the 12 real upcoming items (no titles or links); places still to source with the six planned towns; the showreel draft behind "Play the draft", poster v0.5 (sha256 checked), iframe only on tap. 4.3 phone screens, 2.8 at 1280 px. Open for 5.3: Coming up to this week and next; Covilhã's cedilla.
+
 ## Data and what may be shown
 
 - Counts only: the Editor's lets/index.json (weeks x towns, by type, by topic; SCHEMA.md v0 at 3042e4a, rights classes at a5bc921). The first pass is out of grant (cl-6.abp 03:08Z): design material, not publishable. Nothing item-level public until Dinis and cl-6.rights decide.
