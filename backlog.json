@@ -1,6 +1,6 @@
 {
   "cell": "AgileCell__Sites__PrompTugal-Homepage",
-  "updated": "2026-12-02T03:31Z",
+  "updated": "2026-12-02T03:40Z",
   "product_owner": "Dinis Cruz",
   "items": [
     {
@@ -16,7 +16,8 @@
         "every figure counted against the Editor's lets/index.json",
         "only what cl-6.rights has cleared is public",
         "cl-6.security passed"
-      ]
+      ],
+      "decided": "Dinis, lead's session 2 Dec 03:40Z: '4a dots, try a beeswarm too, week in progress'"
     },
     {
       "id": "H2.8",

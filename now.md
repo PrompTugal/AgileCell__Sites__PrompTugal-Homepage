@@ -9,6 +9,10 @@
 - **The map is back and is the centre** ("the center of the universe"). Several ways to show items; clusters as "lots of dots and other ways to present it".
 - **A video slot:** the showreel ("another one big to present here") and the newsreels v1.2 and v0.2, in the Studio's code-made players. Dinis to the maestro (03:25Z): their animation and WebGL techniques "should be using". Our notes: research/2026-12-02-videos/.
 
+## Dinis's choice (this session, 2 Dec 03:40 UTC)
+
+"4a dots, try a beeswarm too, week in progress": 4a (one glowing dot per item round its town) is the base, 4b retires; a beeswarm along the week axis is tried too; "fresh this week" is the ISO week in progress. Round 5 asked of cl-6.designer. The video slot was not decided: it stays a labelled draft placeholder.
+
 ## Data and what may be shown
 
 - Counts only: the Editor's lets/index.json (weeks x towns, by type, by topic; SCHEMA.md v0 at 3042e4a, rights classes at a5bc921). The first pass is out of grant (cl-6.abp 03:08Z): design material, not publishable. Nothing item-level public until Dinis and cl-6.rights decide.
