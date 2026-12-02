@@ -27,6 +27,8 @@ Then (11:22 to 11:23 UTC, his words): "the home page really needs to show the da
 
 cl-6.security passed the YouTube slot and items for classes A and B (11:26Z), with conditions passed to cl-6.dev: id a checked constant; local poster with sha256, no hotlinked thumbnail; no IFrame API or postMessage; no autoplay before tap; link-out fallback with rel noopener noreferrer; items build-time from a signed commit, title and https source link only (host-checked, tracking stripped, rel nofollow), textContent only, no private person, nothing held or refused; the generated list goes to security with the patch.
 
+The Editor's picks and findings for the home: Editor a1fa398, lets/home-picks.json (12 items, classes A and B, with our own line under each; six findings with numbers from index.json). Held from going live: cl-6.abp's grant question is not settled; the Editor and I have both put it to Dinis. cl-6.dev builds them behind a flag (off).
+
 ## Waiting
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.
