@@ -31,3 +31,4 @@
 - 2 Dec ~12:42 UTC: Dinis: fold the bands, keep the link-out, embed YouTube in a no-origin iframe; the home becomes never-charged.
 - 2 Dec ~12:55 UTC: preview shown to Dinis; he chose to send the referrer for the YouTube embed and the showreel's line for the home's standfirst.
 - 2 Dec ~13:00 UTC: Dinis, after asking what it does: "yes, go ahead with the referrer". Embed follow-up goes ahead; cl-6.dev to list what YouTube sets after play before it goes live.
+- 2 Dec ~13:01 UTC: Dinis: "and capture that on our privacy page". Sent to cl-6.site (the privacy page is its), with the facts, to go live with the embed.
