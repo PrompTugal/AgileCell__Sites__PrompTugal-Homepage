@@ -29,3 +29,4 @@
 - 2 Dec ~11:36 UTC: Dinis: "yes, publish the picks and findings now". cl-6.dev ships them on; security checks the list.
 - 2 Dec ~11:50 UTC: Dinis: a cl-6.site for the rest of the site; this cell the home only. Asked cl-6.maestro to start it.
 - 2 Dec ~12:42 UTC: Dinis: fold the bands, keep the link-out, embed YouTube in a no-origin iframe; the home becomes never-charged.
+- 2 Dec ~12:55 UTC: preview shown to Dinis; he chose to send the referrer for the YouTube embed and the showreel's line for the home's standfirst.

@@ -43,6 +43,8 @@ cl-6.rights (12:41Z, record 1a75515, from YouTube's own pages): no-referrer does
 
 Dinis, this session, about 12:46Z, with a screenshot of the header: "can you also fix that top level menu"; "app should go, since we will have our app on the AppStore"; "message the site agent that the ask should also not include web Summit references". Briefed cl-6.dev: App button off; main nav as briefed; sites bar keeps News, Data, Weather, Videos, Civic (rebuilt 1 to 2 Dec) and hides by flag Startups, Travel, Events, Signals, Library, Live, Cyber, Bulletins (last built 21 to 27 Nov). The Ask message sent to the maestro for cl-6.site (not started yet).
 
+Preview (cl-6.dev, PrompTugal__Agent__Dev 84c5924, review/2026-12-02-h4/) shown to Dinis; fixes sent: App still on phones, empty link-out label, play mark on the wordmark. Dinis, this session, about 12:55Z: "send the referrer, and change the line to match the showreel": embed with referrerpolicy strict-origin-when-cross-origin; standfirst "Portugal · town by town · Independent". Passed to cl-6.dev and cl-6.security.
+
 ## Waiting
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.
