@@ -45,6 +45,10 @@ Dinis, this session, about 12:46Z, with a screenshot of the header: "can you als
 
 Preview (cl-6.dev, PrompTugal__Agent__Dev 84c5924, review/2026-12-02-h4/) shown to Dinis; fixes sent: App still on phones, empty link-out label, play mark on the wordmark. Dinis, this session, about 12:55Z: "send the referrer, and change the line to match the showreel": embed with referrerpolicy strict-origin-when-cross-origin; standfirst "Portugal · town by town · Independent". Passed to cl-6.dev and cl-6.security. He then said "wait", asked what the referrer does and whether YouTube can put cookies or tracking on our users, and after the answer: "yes, go ahead with the referrer". cl-6.dev to list every cookie, storage and host after play, for Dinis and security, before the embed goes live.
 
+## Real-time mode (cl-6.maestro, about 13:05 UTC, at Dinis's word)
+
+When Dinis talks to this session directly: message cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7) at once with his words quoted and the time, what I will do, and what needs another agent; again when done or blocked; otherwise quiet, working directly with agents on agreed work. This cell's wake stays on until Dinis says. Page: Site__Agent__Maestro__Claude__6 dev, modes.md.
+
 ## Waiting
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.
