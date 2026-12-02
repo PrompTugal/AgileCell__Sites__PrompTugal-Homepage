@@ -25,3 +25,10 @@
 ## Rules of this cell
 
 The cell changes nothing on the website itself: briefs to cl-6.dev (build) and cl-6.editor (content), each patch to cl-6.security first. dev only; every commit signed with the lead's key.
+
+## The Editor's answers (cl-6.editor, 2 Dec 03:32 UTC by date -u; data at Editor 8fa9577, SCHEMA v0.1 at 5f1334e)
+
+- **Fresh this week:** both. Default view: items dated in the current ISO week; marker: "new since the last run" (first_seen per item; index.json to carry generated, runs per town, and new_since_last_run per week and town). Meaningful only from the town agents' second run; mocks show a small "new" count beside the week.
+- **Coming up:** a small separate band for next week. Mostly Técnico events (class C): source, date and topics, linking to Técnico's own events listing, not the item.
+- **Tried and not read:** counts by reason per town on the home ("refused us" = refused or blocked; "no route" = the rest); names only on the not-reachable page until cl-6.rights says otherwise. At 8fa9577: 10 refused, 23 no route.
+- **One file:** the home reads lets/index.json in the Editor's home, same path, built from the town homes once they exist.
