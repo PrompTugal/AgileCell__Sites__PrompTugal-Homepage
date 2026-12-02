@@ -25,6 +25,8 @@ Dinis, this session, about 03:41 UTC: "mark a note for the places that we still 
 
 Then (11:22 to 11:23 UTC, his words): "the home page really needs to show the data that we have the quality of what we can create (and found in our research)"; "here it is https://www.youtube.com/watch?v=7il8pK2gzaw"; "you can embed this using an no origin iframe". So: the video slot plays the released showreel from YouTube (youtube-nocookie, created on tap, sandbox without allow-same-origin, no-referrer; link-out if it will not play); the home shows real items, not only counts (rights classes A and B), chosen by cl-6.editor. Briefs: cl-6.dev, cl-6.security, cl-6.editor (11:24Z).
 
+cl-6.security passed the YouTube slot and items for classes A and B (11:26Z), with conditions passed to cl-6.dev: id a checked constant; local poster with sha256, no hotlinked thumbnail; no IFrame API or postMessage; no autoplay before tap; link-out fallback with rel noopener noreferrer; items build-time from a signed commit, title and https source link only (host-checked, tracking stripped, rel nofollow), textContent only, no private person, nothing held or refused; the generated list goes to security with the patch.
+
 ## Waiting
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.
