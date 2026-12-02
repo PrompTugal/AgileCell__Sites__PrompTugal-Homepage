@@ -34,3 +34,4 @@
 - 2 Dec ~13:01 UTC: Dinis: "and capture that on our privacy page". Sent to cl-6.site (the privacy page is its), with the facts, to go live with the embed.
 - 2 Dec ~13:03 UTC: Dinis: the privacy page states the principle that we do not knowingly capture data or put cookies or personal tracking on readers, apart from the browser id and the IP service resolving city and country for observability. Sent to cl-6.site (no privacy page exists yet; a new one).
 - 2 Dec ~13:05 UTC: the Editor's index (c0d2a3c) covers 14 towns with open-data organisations; map follow-up briefed to cl-6.dev. cl-6.security: no IP lookup in obs.js, country from the browser's time zone; put to Dinis.
+- 2 Dec ~13:14 UTC: Dinis: "yes get only country and no we are not on YouTube Partner program". Privacy page: country from time zone only; we earn nothing from YouTube's ads. Sent to cl-6.site and the maestro.
