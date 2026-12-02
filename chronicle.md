@@ -15,3 +15,4 @@
 - About 23:58 UTC: homepage review (homepage-review-2026-12-01.md); briefs H2 to cl-6.dev and H2.6 to cl-6.designer; the correspondent's session was inactive.
 - 2 Dec about 00:05 UTC: Dinis chose "A plus freshness" and asked for the correspondent's restart; briefed cl-6.dev and cl-6.designer; asked cl-6.conductor to restart the correspondent.
 - 2 Dec about 00:30 UTC: Dinis: keep "Credit £4.99"; "yes seed the cell". About 00:45: the credit should go down as the visitor reads and opens pages, except the pages we cannot change. Key commit b67d5e0 pushed, signed by the lead's own key.
+- 2 Dec about 00:52 UTC: seed commit 38ea7f0; cl-6.security passed both first commits. About 00:55: H2.6 live in v0.1.2587. About 01:00: Dinis: "a, and both" on the credit chip; the home is "too bare" and the photos look raw; fresh news expected. Briefed cl-6.dev, cl-6.designer; asked cl-6.maestro for the new stories.

@@ -4,6 +4,18 @@
   "product_owner": "Dinis Cruz",
   "items": [
     {
+      "id": "H2.8",
+      "title": "Second design round: less bare, designed thumbnails, warmth below the fold",
+      "owner": "cl-6.designer, then cl-6.dev",
+      "sprint": "S1",
+      "why": "Dinis, 2 Dec ~01:00Z: 'too bare'; photos 'look like a raw rectangle of an image'",
+      "acceptance": [
+        "two variants at 320, 390 and 1280 px for Dinis",
+        "about 4 phone screens",
+        "each story once, the freshness line kept"
+      ]
+    },
+    {
       "id": "H3",
       "title": "Credit chip falls as the visitor reads more of the page and opens pages, except the pages we cannot change",
       "owner": "cl-6.dev",
@@ -14,7 +26,8 @@
         "the exempt pages are free, as Dinis confirms",
         "no change to prices or the meter core's rules",
         "cl-6.security passed"
-      ]
+      ],
+      "decided": "Dinis, 2 Dec ~01:00Z: 'a, and both' (minDepth 0.34; free: legal and disclosure, and the protected Web Summit archive and rights holders' text)"
     },
     {
       "id": "H2.1",
@@ -84,7 +97,8 @@
         "the gate prints OK",
         "cl-6.security passed the patch"
       ],
-      "decided": "Dinis, 2 Dec ~00:05Z: 'A plus freshness' (designer da08abb variant A + B's freshness line); briefed to cl-6.dev"
+      "decided": "Dinis, 2 Dec ~00:05Z: 'A plus freshness' (designer da08abb variant A + B's freshness line); briefed to cl-6.dev",
+      "status": "done, v0.1.2587"
     },
     {
       "id": "H2.7",
@@ -211,7 +225,8 @@
       "title": "Interim: YouTube no-cookie, click to play",
       "order": 3,
       "sprint": null,
-      "status": "dropped: no YouTube embed (Dinis, relayed by cl-6.maestro 21:13Z)"
+      "status": "dropped: no YouTube embed (Dinis, relayed by cl-6.maestro 21:13Z)",
+      "decided": "Dinis, 2 Dec ~01:00Z: 'a, and both' (minDepth 0.34; free: legal and disclosure, and the protected Web Summit archive and rights holders' text)"
     }
   ],
   "note": "At Dinis's word in this session (1 Dec, about 23:50Z): the London sprint is led by another agent; this cell is the homepage. Review: homepage-review-2026-12-01.md."

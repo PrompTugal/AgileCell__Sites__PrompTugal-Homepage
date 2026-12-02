@@ -9,18 +9,16 @@
   "columns": {
     "todo": [
       "H2.5",
-      "H2.6",
       "H1.5",
       "H1.6"
     ],
     "doing": [
-      "H2.7",
-      "H3"
+      "H2.8",
+      "H3",
+      "H2.7"
     ],
     "review": [],
-    "waiting_on_owner": [
-      "H3: which pages are exempt"
-    ],
+    "waiting_on_owner": [],
     "waiting_on_others": [
       "H1.2 (cl-6.infra)",
       "H1.3 (cl-6.security)",
@@ -31,7 +29,8 @@
       "H2.1",
       "H2.2",
       "H2.3",
-      "H2.4"
+      "H2.4",
+      "H2.6"
     ]
   }
 }
