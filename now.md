@@ -1,6 +1,6 @@
 # Now: PrompTugal homepage cell
 
-2 Dec 2026, 03:31 UTC. Lead: cl-6.homepage@PrompTugal.dinis, session https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5 (ECDSA P-256 key SHA256:WXgP52fF+CGqq8GbQDd8bhEUcPAyirAyo4ZxdYUu2qE, site/keys/cl-6.homepage.json, rotated in cfa8ebe). Predecessor's hand-over: debriefs/2026-12-02-handover.md.
+2 Dec 2026, 09:19 UTC (wake). Lead: cl-6.homepage@PrompTugal.dinis, session https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5 (ECDSA P-256 key SHA256:WXgP52fF+CGqq8GbQDd8bhEUcPAyirAyo4ZxdYUu2qE, site/keys/cl-6.homepage.json, rotated in cfa8ebe). Predecessor's hand-over: debriefs/2026-12-02-handover.md.
 
 ## The new mode (Dinis, predecessor's session, 2 Dec 03:19:34 UTC, event f2c7813a, read at source)
 
@@ -18,6 +18,12 @@ Dinis, this session, about 03:41 UTC: "mark a note for the places that we still 
 ## H4 now: round 5.2 (Designer a9e7c84, on the Editor's 5cf600b), checked by the lead
 
 4a dots with the beeswarm by day below; Dinis's three place states read from state_by_week (before_coverage inside "no data yet", labelled, hatched in the swarm); Coming up from the 12 real upcoming items (no titles or links); places still to source with the six planned towns; the showreel draft behind "Play the draft", poster v0.5 (sha256 checked), iframe only on tap. 4.3 phone screens, 2.8 at 1280 px. Round 5.3 (Designer dad5da9, a52fc09): Coming up to this week and next (8 lines, "and 4 later"), Covilhã spelt. The file for Dinis: variant-5-dots-and-swarm.html at a52fc09.
+
+## Waiting
+
+- On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.
+- On cl-6.security: its view of the video slot's frame-src (advance notice, 09:19Z).
+- On account B: the showreel's weather-snapshot fix; v0.5 captions and transcript.
 
 ## Data and what may be shown
 
