@@ -13,12 +13,16 @@
       "H1.6"
     ],
     "doing": [
+      "H4",
       "H2.8",
-      "H3",
-      "H2.7"
+      "H3"
     ],
     "review": [],
-    "waiting_on_owner": [],
+    "waiting_on_owner": [
+      "H3: opening charge (a third or half)",
+      "H2.8: variant 1, 2 or 1 cropped",
+      "pale bar: what it said"
+    ],
     "waiting_on_others": [
       "H1.2 (cl-6.infra)",
       "H1.3 (cl-6.security)",
@@ -30,7 +34,10 @@
       "H2.2",
       "H2.3",
       "H2.4",
-      "H2.6"
+      "H2.6",
+      "H2.7 (title-case events, v0.1.2586)",
+      "free pages (v0.1.2589)",
+      "Today order and freshness (v0.1.2588)"
     ]
   }
 }
