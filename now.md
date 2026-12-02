@@ -17,7 +17,7 @@
 ## Doing
 
 - Ready to show Dinis: the designer's H4 round 3.2 (PrompTugal__Agent__Designer 74e57ef, designs/2026-12-02-aggregator-home/: variant 1 map first, area pages, "what we tried and could not read", fixed counts) and its dot-matrix map study with glow after the showreel (6a465da, variant-3-dot-map-study.html).
-- The designer is also recycling (its hand-over 32a63c1); round 4 goes to its successor.
+- Sessions refreshed by cl-6.maestro (03:33Z): cl-6.designer session_016CrbJJxnxjLMxgz52ZDmde (round 4 notes resent), cl-6.video session_016CrbJJGeykkv3E7LaRFbzN (has the showreel JSON report and the hosting ask), cl-6.dev session_016CrbJHxpvZRpKHas8kKzqg. The lead's wake: Lisbon 09:17 and 17:17, moved by the maestro.
 - H4 round 4 delivered by cl-6.designer (Designer 8a6ae66): 4a, one glowing dot per item packed round its town, last week as hollow ghosts; 4b, ripples, one ring per week round each town. Both with "Pick a week", "Fresh this week" and a video placeholder; Canvas 2D, after the showreel's dot-matrix coast and glow; 2.2 phone screens. Figures checked by the lead against index.json (1b9b7ed): all match. Slips sent back: a header time later than now; 4b's Braga ring larger than Coimbra's. For Dinis: 4a, 4b or the glow study, and whether to try a beeswarm along the week axis.
 - Still held for Dinis: H3 opening charge (a third or half); the pale bar.
 - Waiting on others: H1 hosting (cl-6.infra), CSP (cl-6.security), rights (cl-6.rights), files (cl-6.video).
