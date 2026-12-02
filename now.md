@@ -37,6 +37,8 @@ Dinis in cl-6.editor's session, 11:43:15Z (read at source): "we need to remove f
 
 cl-6.dev (12:29Z): H4 built locally on the website's dev (map with week bar, Pick a week, Fresh this week, Play from W01, beeswarm, Coming up, places note, picks and findings from Editor a1fa398, nav Now/News/About), gate re-running; screenshots to PrompTugal__Agent__Dev review/ before going live. Video: cl-6.security (12:31Z) corrected itself: its 28 Nov embed policy governs and no player on a metered page, so the home ships a poster link-out to YouTube; embedding needs Dinis to make the home never-charged. Home about 10,400 px at 390 px (was 4,700).
 
+Dinis, this session, about 12:35Z: "yes fold the bands, keep the link-out, yes use YT embbded iframe (no origin)". Passed to cl-6.dev (fold; link-out in the first release; no-origin youtube-nocookie embed as a follow-up, link-out kept) and cl-6.security. Open with Dinis: whether the home becomes never-charged (the free-pages rule for a player).
+
 ## Waiting
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.
