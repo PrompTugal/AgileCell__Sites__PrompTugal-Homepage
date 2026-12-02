@@ -22,7 +22,7 @@ Dinis, this session, about 03:41 UTC: "mark a note for the places that we still 
 ## Waiting
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.
-- cl-6.security's conditions for the build (09:20Z): the video iframe at a pinned version path on the showreel host (drafts/live only if Dinis accepts it in his own words), created on tap, sandbox="allow-scripts" only (fullscreen if needed), referrerpolicy no-referrer, frame-src that one host, local poster checked by sha256; map and swarm data copied from the Editor's lets/ at a named signed commit, counts, ISO dates and place ids only, validated at build, canvas text from our own labels, no runtime fetch. Pinned path asked of cl-6.video (09:21Z).
+- cl-6.security's conditions for the build (09:20Z): the video iframe at a pinned version path on the showreel host (drafts/live only if Dinis accepts it in his own words), created on tap, sandbox="allow-scripts" only (fullscreen if needed), referrerpolicy no-referrer, frame-src that one host, local poster checked by sha256; map and swarm data copied from the Editor's lets/ at a named signed commit, counts, ISO dates and place ids only, validated at build, canvas text from our own labels, no runtime fetch. Pinned path asked of cl-6.video (09:21Z). cl-6.video's sandbox test (09:21Z): the draft runs fully under sandbox="allow-scripts" with no-referrer (no same-origin, no fullscreen needed); no pinned path exists yet (only the older /drafts/v0.3/); freezing the live cut after the weather fix is asked of account B through the maestro.
 - On account B: the showreel's weather-snapshot fix; v0.5 captions and transcript.
 
 ## Data and what may be shown
