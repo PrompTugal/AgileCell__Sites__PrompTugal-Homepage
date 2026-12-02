@@ -1,17 +1,19 @@
 {
   "cell": "AgileCell__Sites__PrompTugal-Homepage",
-  "updated": "2026-12-01T23:55Z",
+  "updated": "2026-12-02T03:31Z",
   "product_owner": "Dinis Cruz",
   "items": [
     {
       "id": "H4",
-      "title": "The homepage as an aggregator of the sourced local news: map of Portugal with places and activity, timeline over ISO weeks, clusters, area pages",
+      "title": "The homepage as an aggregator of the sourced local news: the map at the centre with cluster forms, a week mode with 'fresh this week', a video slot, area pages",
       "owner": "cl-6.designer (concepts), cl-6.editor (data and what is shown), then cl-6.dev",
       "sprint": "S2",
-      "why": "Dinis, cl-6.maestro's session, 2 Dec 03:03Z (read at source): 'the homepage should now be an aggregator of this ... the map that goes into the homepage ... and then the individual areas'. Brief: Site__Agent__Maestro__Claude__6 ec45efd, plans/2026-12-02-sourced-local-news/brief.md",
+      "why": "Dinis, cl-6.maestro's session, 2 Dec 03:03Z (read at source): 'the homepage should now be an aggregator of this ... the map that goes into the homepage ... and then the individual areas'. Brief: Site__Agent__Maestro__Claude__6 ec45efd, plans/2026-12-02-sourced-local-news/brief.md Widened by Dinis in the lead's session, 2 Dec 03:19:34Z (event f2c7813a, read at source): week selection and 'what's fresh in this week'; 'the map needs to come back ... the center of the universe'; clusters with 'lots of dots and other ways'; a place for the showreel and newsreels.",
       "acceptance": [
-        "concepts at 390 and 1280 px, two variants, Dinis chooses",
-        "fed by the towns' weekly folders, every item with source link and date read",
+        "concepts at 390 and 1280 px, two or three variants, Dinis chooses",
+        "week selector and a 'fresh this week' view",
+        "video slot playing the Studio's own players, loaded on tap, never YouTube",
+        "every figure counted against the Editor's lets/index.json",
         "only what cl-6.rights has cleared is public",
         "cl-6.security passed"
       ]

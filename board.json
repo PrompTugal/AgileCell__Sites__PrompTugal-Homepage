@@ -1,8 +1,8 @@
 {
   "cell": "AgileCell__Sites__PrompTugal-Homepage",
   "sprint": {
-    "id": "S1",
-    "goal": "a clean, honest homepage: each story once, today's signed news first, about 4 phone screens; then Newsreel No. 1",
+    "id": "S2",
+    "goal": "the aggregator home: the map at the centre, the week and what is fresh in it, the video slot",
     "starts": "2026-12-02"
   },
   "wip_limit": 3,
@@ -10,17 +10,16 @@
     "todo": [
       "H2.5",
       "H1.5",
-      "H1.6"
+      "H1.6",
+      "H2.8 (folded into H4)"
     ],
     "doing": [
       "H4",
-      "H2.8",
       "H3"
     ],
     "review": [],
     "waiting_on_owner": [
       "H3: opening charge (a third or half)",
-      "H2.8: variant 1, 2 or 1 cropped",
       "pale bar: what it said"
     ],
     "waiting_on_others": [

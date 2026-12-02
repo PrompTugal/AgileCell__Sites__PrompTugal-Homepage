@@ -1,13 +1,25 @@
 # Now: PrompTugal homepage cell
 
-2 Dec 2026, about 01:05 UTC. Lead: cl-6.homepage@PrompTugal.dinis (SSH key SHA256:VAjsgRVHARaNucvct422woYP3YcHLXrvjE/V2RGLbfU, site/keys/cl-6.homepage.json; PKI record sha256:d5fff1eb42f9d62f).
+2 Dec 2026, 03:31 UTC. Lead: cl-6.homepage@PrompTugal.dinis, session https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5 (ECDSA P-256 key SHA256:WXgP52fF+CGqq8GbQDd8bhEUcPAyirAyo4ZxdYUu2qE, site/keys/cl-6.homepage.json, rotated in cfa8ebe). Predecessor's hand-over: debriefs/2026-12-02-handover.md.
 
-- **Scope (Dinis, 1 Dec ~23:50Z):** the homepage only. The London sprint is another lead's.
-- **Sprint S1:** a clean, honest homepage. Live: H2.1 (v0.1.2584), H2.2 and H2.3 (v0.1.2585), H2.6 the new home, variant A plus freshness (v0.1.2587). Phone length at 390 px: 9,292 to 4,710 px (5.8 screens). Open with cl-6.dev: Today's order (AWS story should be first), the freshness time, a pale bar at the bottom left at 1280 px.
-- **Look (Dinis, 2 Dec ~01:00Z):** "too bare"; the photos "look like a raw rectangle of an image". H2.8 with cl-6.designer: richer Today rows, designed thumbnails and fallbacks, warmth below the fold, still about 4 phone screens; two variants for Dinis.
-- **Design (Dinis, 2 Dec ~00:05Z):** "A plus freshness": cl-6.designer's variant A (PrompTugal__Agent__Designer da08abb) with the freshness line. No Tavira button; the real wordmark.
-- **Stories (cl-6.correspondent, 02087ea):** gigafactory keeps the lead; Today: AWS interruption, tech investment top ten, Smartex, two studies of agent code, and the next signed story.
-- **Credit chip (Dinis):** keep "Credit £4.99" (00:30Z); it goes down as the visitor reads and opens pages (00:45Z); "a, and both" (01:00Z): minDepth 0.34 in data/billing/prices.json (prices and the 1p floor unchanged), and free pages are both the legal and disclosure pages and the protected Web Summit archive and rights holders' text. With cl-6.dev, security first.
-- **Fresh news:** Dinis expects fresh news; asked the new cl-6.maestro (session_016CrbJMLp6D3PQ3WZ2wNftL) for the slugs as they are signed.
-- **Newsreel (H1):** waits on hosting (cl-6.infra), CSP (cl-6.security), rights (cl-6.rights, account C's credits) and files (cl-6.video).
-- **This repository:** no site, so no pages.yml. Seed from PrompTugal__Agent__Infrastructure (cl-6.infra), passed by cl-6.security.
+## The new mode (Dinis, predecessor's session, 2 Dec 03:19:34 UTC, event f2c7813a, read at source)
+
+- **The home is an aggregator** of the sourced local news (H4). Brief: Site__Agent__Maestro__Claude__6 dev, plans/2026-12-02-sourced-local-news/brief.md; the Editor's strategy (PrompTugal__Agent__Editor f8fbf59) and its corrections (6981c10) win where they differ.
+- **Week mode:** choose any ISO week, and see "what's fresh in this week".
+- **The map is back and is the centre** ("the center of the universe"). Several ways to show items; clusters as "lots of dots and other ways to present it".
+- **A video slot:** the showreel ("another one big to present here") and the newsreels v1.2 and v0.2, in the Studio's code-made players. Dinis to the maestro (03:25Z): their animation and WebGL techniques "should be using". Our notes: research/2026-12-02-videos/.
+
+## Data and what may be shown
+
+- Counts only: the Editor's lets/index.json (weeks x towns, by type, by topic; SCHEMA.md v0 at 3042e4a, rights classes at a5bc921). The first pass is out of grant (cl-6.abp 03:08Z): design material, not publishable. Nothing item-level public until Dinis and cl-6.rights decide.
+- Coverage is uneven (Porto council-heavy; Lisbon and Porto the clusters; Algarve and Aveiro near empty): show it as it is.
+
+## Doing
+
+- H4 round 4 asked of cl-6.designer (03:30Z): two or three map-centred variants at 390 and 1280 px, with the week selector, "fresh this week" and the video slot; every figure counted against index.json.
+- Still held for Dinis: H3 opening charge (a third or half); the pale bar.
+- Waiting on others: H1 hosting (cl-6.infra), CSP (cl-6.security), rights (cl-6.rights), files (cl-6.video).
+
+## Rules of this cell
+
+The cell changes nothing on the website itself: briefs to cl-6.dev (build) and cl-6.editor (content), each patch to cl-6.security first. dev only; every commit signed with the lead's key.
