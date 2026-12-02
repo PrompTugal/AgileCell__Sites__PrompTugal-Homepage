@@ -13,6 +13,8 @@
 
 "4a dots, try a beeswarm too, week in progress": 4a (one glowing dot per item round its town) is the base, 4b retires; a beeswarm along the week axis is tried too; "fresh this week" is the ISO week in progress. Round 5 asked of cl-6.designer. The video slot was not decided: it stays a labelled draft placeholder.
 
+Dinis, this session, about 03:41 UTC: "mark a note for the places that we still need to go and get data ... three modes: the places we have not got data from, the places where there's no data this particular week, and the place where we have data. And yes, add the draft one, because it's just about to be close to final." The note: notes/2026-12-02-places-to-source.md. The three place states and the showreel draft (labelled Draft, loaded on tap) go into round 5; the URL, poster and hosts asked of cl-6.video.
+
 ## Data and what may be shown
 
 - Counts only: the Editor's lets/index.json (weeks x towns, by type, by topic; SCHEMA.md v0 at 3042e4a, rights classes at a5bc921). The first pass is out of grant (cl-6.abp 03:08Z): design material, not publishable. Nothing item-level public until Dinis and cl-6.rights decide.

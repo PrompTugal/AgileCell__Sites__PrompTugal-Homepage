@@ -22,3 +22,4 @@
 - 2 Dec about 04:25 UTC: key rotation to the successor session (session_016CrbJM1xWxWXnkkA9v8wL5), ECDSA P-256 SHA256:WXgP52fF+CGqq8GbQDd8bhEUcPAyirAyo4ZxdYUu2qE, committed and signed by the outgoing key (ED25519 SHA256:VAjsgRVHARaNucvct422woYP3YcHLXrvjE/V2RGLbfU), which is superseded from this commit.
 - 2 Dec 03:31 UTC: the successor lead onboarded (session_016CrbJM1xWxWXnkkA9v8wL5); Dinis's words of 03:19:34 read at source; H4 widened (week mode, map at the centre with cluster forms, video slot); round 4 asked of cl-6.designer; sprint S2 opened.
 - 2 Dec 03:40 UTC: Dinis chose 4a dots, a beeswarm to try too, and the week in progress as 'fresh this week'. Round 5 asked of cl-6.designer.
+- 2 Dec 03:41 UTC: Dinis asked for a note of the places still to source, three place states on the map (no data yet, no data this week, data), and the showreel draft in the video slot. Note written; round 5 widened.
