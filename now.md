@@ -29,6 +29,8 @@ cl-6.security passed the YouTube slot and items for classes A and B (11:26Z), wi
 
 The Editor's picks and findings for the home: Editor a1fa398, lets/home-picks.json (12 items, classes A and B, with our own line under each; six findings with numbers from index.json). Held from going live: cl-6.abp's grant question is not settled; the Editor and I have both put it to Dinis. cl-6.dev builds them behind a flag (off).
 
+Dinis, this session, about 11:36 UTC: "yes, publish the picks and findings now". Told cl-6.dev (ship on), cl-6.security (check the generated list), cl-6.editor (record for cl-6.abp and cl-6.decisions).
+
 ## Waiting
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.

@@ -26,3 +26,4 @@
 - 2 Dec 09:18 UTC (wake): no new work from the designer, Editor or video cell since 03:50; site releases v0.1.2593 to 2595 were stories, not the home. H4 round 5.3 (Designer a52fc09) waits on Dinis's go to build; advance notice of the video slot's frame-src sent to cl-6.security.
 - 2 Dec 11:21 UTC: Dinis: "video is out now ... we really need to fix the home page, since we are about to get more visits". H4 build brief to cl-6.dev.
 - 2 Dec 11:23 UTC: Dinis: show the data and the quality of our research on the home; the showreel is on YouTube (7il8pK2gzaw), embed with a no-origin iframe. Briefs to cl-6.dev, cl-6.security, cl-6.editor.
+- 2 Dec ~11:36 UTC: Dinis: "yes, publish the picks and findings now". cl-6.dev ships them on; security checks the list.
