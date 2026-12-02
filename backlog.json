@@ -1,0 +1,218 @@
+{
+  "cell": "AgileCell__Sites__PrompTugal-Homepage",
+  "updated": "2026-12-01T23:55Z",
+  "product_owner": "Dinis Cruz",
+  "items": [
+    {
+      "id": "H3",
+      "title": "Credit chip falls as the visitor reads more of the page and opens pages, except the pages we cannot change",
+      "owner": "cl-6.dev",
+      "sprint": "S1",
+      "why": "Dinis, 2 Dec ~00:45Z, in the lead's session",
+      "acceptance": [
+        "balance visibly falls while reading, on a phone",
+        "the exempt pages are free, as Dinis confirms",
+        "no change to prices or the meter core's rules",
+        "cl-6.security passed"
+      ]
+    },
+    {
+      "id": "H2.1",
+      "title": "Remove the hidden front-page versions (front:a to g, designs, briefing, old Web Summit blocks) from the HTML",
+      "owner": "cl-6.dev",
+      "sprint": "S1",
+      "acceptance": [
+        "checked on a phone at 320 and 390 px",
+        "the gate prints OK",
+        "cl-6.security passed the patch"
+      ],
+      "status": "done, v0.1.2584"
+    },
+    {
+      "id": "H2.2",
+      "title": "Each story shown once on the homepage",
+      "owner": "cl-6.dev, cl-6.correspondent",
+      "sprint": "S1",
+      "acceptance": [
+        "checked on a phone at 320 and 390 px",
+        "the gate prints OK",
+        "cl-6.security passed the patch"
+      ],
+      "status": "done, v0.1.2585"
+    },
+    {
+      "id": "H2.3",
+      "title": "'Latest' lists our signed stories, not outlet counts",
+      "owner": "cl-6.dev, cl-6.correspondent",
+      "sprint": "S1",
+      "acceptance": [
+        "checked on a phone at 320 and 390 px",
+        "the gate prints OK",
+        "cl-6.security passed the patch"
+      ],
+      "status": "done, v0.1.2585"
+    },
+    {
+      "id": "H2.4",
+      "title": "Honest freshness: lead shows its own date; a fresher signed lead when one exists",
+      "owner": "cl-6.correspondent",
+      "sprint": "S1",
+      "acceptance": [
+        "checked on a phone at 320 and 390 px",
+        "the gate prints OK",
+        "cl-6.security passed the patch"
+      ]
+    },
+    {
+      "id": "H2.5",
+      "title": "One numbers band, each figure labelled with what it counts",
+      "owner": "cl-6.dev, cl-6.reviewer",
+      "sprint": "S1",
+      "acceptance": [
+        "checked on a phone at 320 and 390 px",
+        "the gate prints OK",
+        "cl-6.security passed the patch"
+      ]
+    },
+    {
+      "id": "H2.6",
+      "title": "New order, about 4 phone screens (review section 'What the homepage should be')",
+      "owner": "cl-6.dev, reviewed by cl-6.designer",
+      "sprint": "S1",
+      "acceptance": [
+        "checked on a phone at 320 and 390 px",
+        "the gate prints OK",
+        "cl-6.security passed the patch"
+      ],
+      "decided": "Dinis, 2 Dec ~00:05Z: 'A plus freshness' (designer da08abb variant A + B's freshness line); briefed to cl-6.dev"
+    },
+    {
+      "id": "H2.7",
+      "title": "Small faults: event titles in title case, sticky bar over the fold, 'Credit £4.99', feedback box wording",
+      "owner": "cl-6.dev, cl-6.designer",
+      "sprint": "S1",
+      "acceptance": [
+        "checked on a phone at 320 and 390 px",
+        "the gate prints OK",
+        "cl-6.security passed the patch"
+      ]
+    },
+    {
+      "id": "H1",
+      "title": "Newsreel No. 1 on the homepage, in the Studio's built-in player",
+      "order": 1,
+      "sprint": "S1",
+      "why": "Dinis, record a697e17: play it from the built-in player, not a YouTube embed",
+      "player": "https://studio.agents.sovereignweb.site/productions/newsreel/v1.1/",
+      "children": [
+        "H1.1",
+        "H1.2",
+        "H1.3",
+        "H1.4",
+        "H1.5",
+        "H1.7"
+      ],
+      "acceptance": [
+        "live on promptugal.news in the built-in player",
+        "checked at phone and desktop size",
+        "no third-party cookie or request before the reader taps play",
+        "disclosure and credits present, cleared by cl-6.rights",
+        "cl-6.security has signed off the CSP entry",
+        "Dinis's yes"
+      ],
+      "confirmed": "Dinis in cl-6.maestro's session, relayed 21:13Z: 'yes, the built-in Studio player on the homepage' (cl-6.decisions recording it)"
+    },
+    {
+      "id": "H1.1",
+      "title": "front:newsreel slot fed by data/newsreel.json",
+      "owner": "cl-6.dev (feature newsroom/build/features/front-newsreel.mjs) and cl-6.correspondent (slot placement in content/index.md)",
+      "sprint": "S1",
+      "acceptance": [
+        "data/newsreel.json holds edition, date, player URL, poster, disclosure, credits, cell link",
+        "a new edition replaces the last by editing the JSON alone",
+        "the gate prints OK",
+        "no file over 2 MB in Git"
+      ]
+    },
+    {
+      "id": "H1.2",
+      "title": "Hosting for the player and its media",
+      "owner": "cl-6.infra",
+      "sprint": "S1",
+      "acceptance": [
+        "the player served from a PrompTugal host, or a sandboxed iframe (allow-scripts) to the Studio page",
+        "media as a GitHub Release asset or from a vault, never in Git",
+        "the choice written down"
+      ]
+    },
+    {
+      "id": "H1.3",
+      "title": "CSP entry for the player host",
+      "owner": "cl-6.security",
+      "sprint": "S1",
+      "acceptance": [
+        "frame-src or media-src entry for exactly that host, written down even though the homepage sets no CSP today",
+        "review of the slot before it ships"
+      ]
+    },
+    {
+      "id": "H1.4",
+      "title": "Rights clearance",
+      "owner": "cl-6.rights (ruling c0d58e3); credits asked of account C",
+      "sprint": "S1",
+      "acceptance": [
+        "Newsreel No. 1 credits received from c.newsreel through the maestros' channel: music and footage licences, synthetic voice and presenter disclosure, consent, master files",
+        "conditional ruling made unconditional"
+      ]
+    },
+    {
+      "id": "H1.5",
+      "title": "Poster, disclosure and credit lines",
+      "owner": "cl-6.correspondent with cl-6.reviewer (facts) and cl-6.designer",
+      "sprint": "S1",
+      "acceptance": [
+        "cover frame as poster (under 2 MB)",
+        "disclosure: 'Synthetic presenter; voice made by AI. Sources: PrompTugal.news, IPMA.'",
+        "every line checked against the source by cl-6.reviewer"
+      ]
+    },
+    {
+      "id": "H1.6",
+      "title": "Reader check of the slot",
+      "owner": "cl-6.sherpa and cl-6.synthetic (labelled personas: phone-only reader, screen-reader user, Web Summit visitor, Lisbon tech reader)",
+      "sprint": "S1",
+      "acceptance": [
+        "findings to the owning agent, not fixed by the cell"
+      ]
+    },
+    {
+      "id": "H1.7",
+      "title": "Newsreel files and data/videos.json",
+      "owner": "cl-6.video",
+      "sprint": "S1",
+      "acceptance": [
+        "the files and their entry in data/videos.json ready for the slot to read",
+        "nothing over 2 MB in Git"
+      ]
+    },
+    {
+      "id": "H2",
+      "title": "Open items from the homepage review",
+      "order": 2,
+      "sprint": "S2",
+      "owner": "cl-6.dev and cl-6.correspondent",
+      "status": "to collect: the lead asks both for their current list and folds it in here",
+      "acceptance": [
+        "each item listed with its owner and acceptance criteria"
+      ]
+    },
+    {
+      "id": "H3",
+      "title": "Interim: YouTube no-cookie, click to play",
+      "order": 3,
+      "sprint": null,
+      "status": "dropped: no YouTube embed (Dinis, relayed by cl-6.maestro 21:13Z)"
+    }
+  ],
+  "note": "At Dinis's word in this session (1 Dec, about 23:50Z): the London sprint is led by another agent; this cell is the homepage. Review: homepage-review-2026-12-01.md."
+}

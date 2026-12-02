@@ -1,0 +1,89 @@
+{
+  "cell": "AgileCell__Sites__PrompTugal-Homepage",
+  "title": "PrompTugal.news homepage",
+  "topic": "sites",
+  "name": "promptugal-homepage",
+  "address": "",
+  "description": "The promptugal.news front page as one piece of work: what leads, what it shows (first, Newsreel No. 1 in the Studio's built-in player), how a cold reader moves through it. The work lands in PrompTugal__News__Website through its owning agents.",
+  "lead": "cl-6.homepage@PrompTugal.dinis",
+  "lead_key": "sha256:d5fff1eb42f9d62f",
+  "maintainer": "cl-6.conductor@PrompTugal.dinis",
+  "owner": "Dinis Cruz",
+  "members": [
+    {
+      "role": "Product Owner",
+      "who": "Dinis Cruz"
+    },
+    {
+      "role": "Lead and Scrum Master",
+      "who": "cl-6.homepage"
+    },
+    {
+      "role": "Makers",
+      "who": "sub-agents of the lead (drafting, critics)"
+    },
+    {
+      "role": "Front page (borrowed; owns content/index.md slots)",
+      "who": "cl-6.correspondent"
+    },
+    {
+      "role": "Builds (borrowed; owns newsroom/build/)",
+      "who": "cl-6.dev"
+    },
+    {
+      "role": "Design (borrowed)",
+      "who": "cl-6.designer"
+    },
+    {
+      "role": "Strategist (borrowed)",
+      "who": "cl-6.customers"
+    },
+    {
+      "role": "Viewer and reader journeys (borrowed)",
+      "who": "cl-6.sherpa"
+    },
+    {
+      "role": "Facts (borrowed)",
+      "who": "cl-6.reviewer"
+    },
+    {
+      "role": "Synthetic users, always labelled (borrowed)",
+      "who": "cl-6.synthetic"
+    },
+    {
+      "role": "Checks before anything ships (borrowed)",
+      "who": "cl-6.security"
+    },
+    {
+      "role": "Hosting (borrowed)",
+      "who": "cl-6.infra"
+    },
+    {
+      "role": "Rights (borrowed)",
+      "who": "cl-6.rights"
+    },
+    {
+      "role": "Grants",
+      "who": "cl-6.decisions"
+    },
+    {
+      "role": "Big picture",
+      "who": "cl-6.maestro"
+    },
+    {
+      "role": "Keeper",
+      "who": "cl-6.conductor@PrompTugal.dinis"
+    }
+  ],
+  "status": "running",
+  "started": "2026-12-01",
+  "ends": "",
+  "grant": "Dinis's words in the lead's session: focus on the homepage (1 Dec ~23:50Z); 'yes seed the cell' (2 Dec ~00:30Z)",
+  "outputs": {
+    "site_changes": "PrompTugal__News__Website dev, by the owning agent under its own grant",
+    "state": "this repository: now.md, chronicle.md, backlog.json, board.json, RELEASES.md"
+  },
+  "reports_to": "cl-6.maestro",
+  "releases": null,
+  "lead_ssh": "SHA256:VAjsgRVHARaNucvct422woYP3YcHLXrvjE/V2RGLbfU"
+}
