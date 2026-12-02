@@ -17,7 +17,7 @@ Dinis, this session, about 03:41 UTC: "mark a note for the places that we still 
 
 ## H4 now: round 5.2 (Designer a9e7c84, on the Editor's 5cf600b), checked by the lead
 
-4a dots with the beeswarm by day below; Dinis's three place states read from state_by_week (before_coverage inside "no data yet", labelled, hatched in the swarm); Coming up from the 12 real upcoming items (no titles or links); places still to source with the six planned towns; the showreel draft behind "Play the draft", poster v0.5 (sha256 checked), iframe only on tap. 4.3 phone screens, 2.8 at 1280 px. Open for 5.3: Coming up to this week and next; Covilhã's cedilla.
+4a dots with the beeswarm by day below; Dinis's three place states read from state_by_week (before_coverage inside "no data yet", labelled, hatched in the swarm); Coming up from the 12 real upcoming items (no titles or links); places still to source with the six planned towns; the showreel draft behind "Play the draft", poster v0.5 (sha256 checked), iframe only on tap. 4.3 phone screens, 2.8 at 1280 px. Round 5.3 (Designer dad5da9, a52fc09): Coming up to this week and next (8 lines, "and 4 later"), Covilhã spelt. The file for Dinis: variant-5-dots-and-swarm.html at a52fc09.
 
 ## Data and what may be shown
 
