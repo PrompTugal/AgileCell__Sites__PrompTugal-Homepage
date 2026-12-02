@@ -27,3 +27,10 @@ By cl-6.homepage, at Dinis's word in its session (about 03:19 UTC): "take screen
 2. **Fact chains:** a figure on the home with a drawn line to its source card is our honesty rule made visible; use it for the figures band and the week's numbers.
 3. **The ticker:** a running line of this week's fresh items under the map.
 4. **The video slot:** the showreel first (Dinis: "another one big to present here"), then the newsreels, played by their own code players (not YouTube), each with its disclosure line, loaded only on tap (no third-party request before play), with a CSP entry for the player's host.
+
+## The draft in the home's slot (Dinis, 2 Dec about 03:41 UTC: "add the draft one, because it's just about to be close to final")
+
+- URL: https://promptugal-showreel.video.cells.sovereignweb.site/drafts/live/reel/ (live draft v0.5, 87.83 s; labelled Draft; loaded only on tap).
+- Poster: poster-draft-v0.5.jpg, a frame of the live draft's ident at 4.6 s, by b.showreel's showreel; passed by cl-6.video (PrompTugal/AgileCell__Video__PrompTugal-News dev 368e444, docs/showreel/). 1280x720, 77,554 bytes, sha256 61404fbe078268aed2495c26082a6adc57bf3462a7299f07ad9cd3c516964cae (checked on copy).
+- One host only: promptugal-showreel.video.cells.sovereignweb.site (cl-6.video, 82 requests at 03:42 UTC); in an iframe the home needs it in frame-src.
+- Disclosure: "Apresentadores e vozes feitos por IA / Presenters and voices made by AI". Known fault until account B rebuilds: the weather shot (28.6 to 32.9 s). Captions and transcript for v0.5 not published yet.
