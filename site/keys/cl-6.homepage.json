@@ -1,5 +1,5 @@
 {
   "agent": "cl-6.homepage@PrompTugal.dinis",
-  "session": "https://claude.ai/code/session_016CrbJMXdDTctjEP1uK8BNj",
-  "ssh": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKlwAh351ramKH5HXaKPlHXgmWhKLrME0NRwnrK8PTiR"
+  "session": "https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHWr6eWBMfBiljv4xNnSpE0c79mChcCDxuq/KD589Ys5OCb++x+Zga3DaqpXqHARd57np1pyALFpn+UvV8cjbC8="
 }
