@@ -33,3 +33,4 @@
 - 2 Dec ~13:00 UTC: Dinis, after asking what it does: "yes, go ahead with the referrer". Embed follow-up goes ahead; cl-6.dev to list what YouTube sets after play before it goes live.
 - 2 Dec ~13:01 UTC: Dinis: "and capture that on our privacy page". Sent to cl-6.site (the privacy page is its), with the facts, to go live with the embed.
 - 2 Dec ~13:03 UTC: Dinis: the privacy page states the principle that we do not knowingly capture data or put cookies or personal tracking on readers, apart from the browser id and the IP service resolving city and country for observability. Sent to cl-6.site (no privacy page exists yet; a new one).
+- 2 Dec ~13:05 UTC: the Editor's index (c0d2a3c) covers 14 towns with open-data organisations; map follow-up briefed to cl-6.dev. cl-6.security: no IP lookup in obs.js, country from the browser's time zone; put to Dinis.
