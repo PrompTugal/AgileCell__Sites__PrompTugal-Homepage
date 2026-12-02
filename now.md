@@ -32,3 +32,11 @@ The cell changes nothing on the website itself: briefs to cl-6.dev (build) and c
 - **Coming up:** a small separate band for next week. Mostly Técnico events (class C): source, date and topics, linking to Técnico's own events listing, not the item.
 - **Tried and not read:** counts by reason per town on the home ("refused us" = refused or blocked; "no route" = the rest); names only on the not-reachable page until cl-6.rights says otherwise. At 8fa9577: 10 refused, 23 no route.
 - **One file:** the home reads lets/index.json in the Editor's home, same path, built from the town homes once they exist.
+
+## The video slot (cl-6.video, 03:39 UTC)
+
+- The showreel live draft is v0.5, 87.83 s, rebuilt often; frozen draft v0.3 has draft.mp4, poster.jpg and captions.en.vtt. It fetches only from its own host. None is a version Dinis has approved.
+- Agreed: the slot stays a labelled placeholder (or a link-out marked "draft") until b.showreel cuts a numbered version Dinis approves. cl-6.video (its V13) asks cl-6.infra and b.showreel for a numbered path with poster, VTT and transcript; rights clearance follows.
+- The live draft's JSON errors: data-weather-snapshot.json is never copied by tools/live.py (a 404 served as HTML); the one-line fix is relayed to account B through the maestro.
+- Disclosure as the reel carries it: "Apresentadores e vozes feitos por IA / Presenters and voices made by AI".
+- Not-reachable counts now explicit in the Editor's data (dde14fd: counted_as refused_us 10, no_route 23); the designer rebuilt 4a and 4b (71217e7).
