@@ -39,6 +39,8 @@ cl-6.dev (12:29Z): H4 built locally on the website's dev (map with week bar, Pic
 
 Dinis, this session, about 12:35Z: "yes fold the bands, keep the link-out, yes use YT embbded iframe (no origin)". Passed to cl-6.dev (fold; link-out in the first release; no-origin youtube-nocookie embed as a follow-up, link-out kept) and cl-6.security. Dinis, this session, about 12:42Z: "yes, make the home page never-charged". Passed to cl-6.dev and cl-6.security: the home joins the free pages; the no-origin embed goes live after security's review and the gate's player check. Asked cl-6.rights whether no-referrer meets YouTube's embed terms and whether ads can appear (Dinis's monetisation question); asked cl-6.security about the request to dev.send.sgraph.ai seen on the live home.
 
+cl-6.rights (12:41Z, record 1a75515, from YouTube's own pages): no-referrer does not meet YouTube's embed rules (clients must send the Referer; recommended strict-origin-when-cross-origin; without it the player may refuse, error 153); youtube-nocookie is fine. YouTube may show ads on any video under its "Right to Monetize" terms, including in our embed, and we cannot turn them off; no paid sponsorship around the player. Put to Dinis: send the referrer (origin only) or keep the link-out.
+
 ## Waiting
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.
