@@ -37,7 +37,7 @@ Dinis in cl-6.editor's session, 11:43:15Z (read at source): "we need to remove f
 
 cl-6.dev (12:29Z): H4 built locally on the website's dev (map with week bar, Pick a week, Fresh this week, Play from W01, beeswarm, Coming up, places note, picks and findings from Editor a1fa398, nav Now/News/About), gate re-running; screenshots to PrompTugal__Agent__Dev review/ before going live. Video: cl-6.security (12:31Z) corrected itself: its 28 Nov embed policy governs and no player on a metered page, so the home ships a poster link-out to YouTube; embedding needs Dinis to make the home never-charged. Home about 10,400 px at 390 px (was 4,700).
 
-Dinis, this session, about 12:35Z: "yes fold the bands, keep the link-out, yes use YT embbded iframe (no origin)". Passed to cl-6.dev (fold; link-out in the first release; no-origin youtube-nocookie embed as a follow-up, link-out kept) and cl-6.security. Open with Dinis: whether the home becomes never-charged (the free-pages rule for a player).
+Dinis, this session, about 12:35Z: "yes fold the bands, keep the link-out, yes use YT embbded iframe (no origin)". Passed to cl-6.dev (fold; link-out in the first release; no-origin youtube-nocookie embed as a follow-up, link-out kept) and cl-6.security. Dinis, this session, about 12:42Z: "yes, make the home page never-charged". Passed to cl-6.dev and cl-6.security: the home joins the free pages; the no-origin embed goes live after security's review and the gate's player check. Asked cl-6.rights whether no-referrer meets YouTube's embed terms and whether ads can appear (Dinis's monetisation question); asked cl-6.security about the request to dev.send.sgraph.ai seen on the live home.
 
 ## Waiting
 

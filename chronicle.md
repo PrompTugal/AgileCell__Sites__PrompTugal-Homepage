@@ -28,3 +28,4 @@
 - 2 Dec 11:23 UTC: Dinis: show the data and the quality of our research on the home; the showreel is on YouTube (7il8pK2gzaw), embed with a no-origin iframe. Briefs to cl-6.dev, cl-6.security, cl-6.editor.
 - 2 Dec ~11:36 UTC: Dinis: "yes, publish the picks and findings now". cl-6.dev ships them on; security checks the list.
 - 2 Dec ~11:50 UTC: Dinis: a cl-6.site for the rest of the site; this cell the home only. Asked cl-6.maestro to start it.
+- 2 Dec ~12:42 UTC: Dinis: fold the bands, keep the link-out, embed YouTube in a no-origin iframe; the home becomes never-charged.
