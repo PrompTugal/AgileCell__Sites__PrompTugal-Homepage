@@ -23,6 +23,8 @@ Dinis, this session, about 03:41 UTC: "mark a note for the places that we still 
 
 "ok, video is out now, so we really need to fix the home page, since we are about to get more visits". Build brief H4 sent to cl-6.dev (11:23Z): the aggregator from Designer a52fc09 under cl-6.security's conditions; if the video path is not settled, ship the rest with the poster and a "coming" label, then a one-line iframe patch. The showreel's own site (v0.1.56, 11:22Z) still says "No version approved yet"; asked Dinis where the video is out.
 
+Then (11:22 to 11:23 UTC, his words): "the home page really needs to show the data that we have the quality of what we can create (and found in our research)"; "here it is https://www.youtube.com/watch?v=7il8pK2gzaw"; "you can embed this using an no origin iframe". So: the video slot plays the released showreel from YouTube (youtube-nocookie, created on tap, sandbox without allow-same-origin, no-referrer; link-out if it will not play); the home shows real items, not only counts (rights classes A and B), chosen by cl-6.editor. Briefs: cl-6.dev, cl-6.security, cl-6.editor (11:24Z).
+
 ## Waiting
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.
