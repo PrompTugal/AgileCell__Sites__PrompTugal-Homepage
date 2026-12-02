@@ -33,6 +33,8 @@ Dinis, this session, about 11:36 UTC: "yes, publish the picks and findings now".
 
 Dinis in cl-6.editor's session, 11:38Z (read at source): "(we need a map that shows this in action)". A Play control (W01 to the week in progress, about a second a week, coverage arriving) briefed straight to cl-6.dev, the designer's session being idle; a follow-up if it would hold the release. cl-6.security passed home-picks.json at Editor a1fa398 byte for byte (11:38Z); the build copies that file.
 
+Dinis in cl-6.editor's session, 11:43:15Z (read at source): "we need to remove from the main navigation pages and links that don't go to real data", and asked which agent looks after the rest of the site. Passed to cl-6.dev with the home release: main nav Now, News, About; Newsroom to the utility line; The Algarve, Companies, People, Portugal and the graph off the main nav (pages kept by URL). Who owns the rest of the site: put to Dinis.
+
 ## Waiting
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.
