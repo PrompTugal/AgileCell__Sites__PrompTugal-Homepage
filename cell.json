@@ -85,5 +85,6 @@
   },
   "reports_to": "cl-6.maestro",
   "releases": null,
-  "lead_ssh": "SHA256:VAjsgRVHARaNucvct422woYP3YcHLXrvjE/V2RGLbfU"
+  "lead_ssh": "SHA256:VAjsgRVHARaNucvct422woYP3YcHLXrvjE/V2RGLbfU",
+  "handover": "debriefs/2026-12-02-handover.md"
 }
