@@ -35,6 +35,8 @@ Dinis in cl-6.editor's session, 11:38Z (read at source): "(we need a map that sh
 
 Dinis in cl-6.editor's session, 11:43:15Z (read at source): "we need to remove from the main navigation pages and links that don't go to real data", and asked which agent looks after the rest of the site. Passed to cl-6.dev with the home release: main nav Now, News, About; Newsroom to the utility line; The Algarve, Companies, People, Portugal and the graph off the main nav (pages kept by URL). Who owns the rest of the site: Dinis, this session, about 11:50Z: "I think we need a c-6-.site that is focused on the rest of the site, with you focused only on the home page". He added: "since that is one of the most important ones". Asked the new cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7) to start cl-6.site, with a hand-over; this cell keeps only the home (the nav change goes with this release, then nav.json is cl-6.site's).
 
+cl-6.dev (12:29Z): H4 built locally on the website's dev (map with week bar, Pick a week, Fresh this week, Play from W01, beeswarm, Coming up, places note, picks and findings from Editor a1fa398, nav Now/News/About), gate re-running; screenshots to PrompTugal__Agent__Dev review/ before going live. Video: cl-6.security (12:31Z) corrected itself: its 28 Nov embed policy governs and no player on a metered page, so the home ships a poster link-out to YouTube; embedding needs Dinis to make the home never-charged. Home about 10,400 px at 390 px (was 4,700).
+
 ## Waiting
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.
