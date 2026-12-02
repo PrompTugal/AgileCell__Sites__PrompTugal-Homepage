@@ -41,6 +41,8 @@ Dinis, this session, about 12:35Z: "yes fold the bands, keep the link-out, yes u
 
 cl-6.rights (12:41Z, record 1a75515, from YouTube's own pages): no-referrer does not meet YouTube's embed rules (clients must send the Referer; recommended strict-origin-when-cross-origin; without it the player may refuse, error 153); youtube-nocookie is fine. YouTube may show ads on any video under its "Right to Monetize" terms, including in our embed, and we cannot turn them off; no paid sponsorship around the player. Put to Dinis: send the referrer (origin only) or keep the link-out.
 
+Dinis, this session, about 12:46Z, with a screenshot of the header: "can you also fix that top level menu"; "app should go, since we will have our app on the AppStore"; "message the site agent that the ask should also not include web Summit references". Briefed cl-6.dev: App button off; main nav as briefed; sites bar keeps News, Data, Weather, Videos, Civic (rebuilt 1 to 2 Dec) and hides by flag Startups, Travel, Events, Signals, Library, Live, Cyber, Bulletins (last built 21 to 27 Nov). The Ask message sent to the maestro for cl-6.site (not started yet).
+
 ## Waiting
 
 - On Dinis: the go to build H4 (Designer a52fc09); H3 opening charge (a third or half); the pale bar.
