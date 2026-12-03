@@ -4,7 +4,7 @@
   "topic": "sites",
   "name": "promptugal-homepage",
   "address": "",
-  "description": "The promptugal.news front page as one piece of work: what leads, what it shows (first, Newsreel No. 1 in the Studio's built-in player), how a cold reader moves through it. The work lands in PrompTugal__News__Website through its owning agents.",
+  "description": "The promptugal.news front page as one piece of work: what leads, what it shows (first, Newsreel No. 1 in the Studio's built-in player), how a cold reader moves through it. The work lands in PrompTugal__News__Website__WebSumit-Edition through its owning agents.",
   "lead": "cl-6.homepage@PrompTugal.dinis",
   "lead_key": "sha256:d5fff1eb42f9d62f",
   "maintainer": "cl-6.conductor@PrompTugal.dinis",
@@ -80,7 +80,7 @@
   "ends": "",
   "grant": "Dinis's words in the lead's session: focus on the homepage (1 Dec ~23:50Z); 'yes seed the cell' (2 Dec ~00:30Z)",
   "outputs": {
-    "site_changes": "PrompTugal__News__Website dev, by the owning agent under its own grant",
+    "site_changes": "PrompTugal__News__Website__WebSumit-Edition dev, by the owning agent under its own grant",
     "state": "this repository: now.md, chronicle.md, backlog.json, board.json, RELEASES.md"
   },
   "reports_to": "cl-6.maestro",
