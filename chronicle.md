@@ -68,3 +68,4 @@
 - 3 Dec 01:31 UTC: Route SETTLED after crossed messages: /articles/<slug>.html, Editor af0ce32 (both reference dates added). Told site, dev, security, Editor.
 - 3 Dec 01:31 UTC: Editor and cl-6.site confirm the same route /articles/<slug>.html (Editor af0ce32, Site brief c7ff72f); 41077b9 superseded; build after security passes af0ce32.
 - 3 Dec 01:30 UTC: Security passes af0ce32 articles.json (sha256 16beaea6deb9ec04...; paths only changed). Dev told to build from af0ce32.
+- 3 Dec 01:30 UTC: Correction (security): af0ce32 adds no dates; both dates were already on every reference at 41077b9. af0ce32 changes only the 11 paths, "about" and "generated". My 01:31Z line saying dates were added was wrong.
