@@ -66,3 +66,4 @@
 - 3 Dec 01:28 UTC: Security PASS Editor 41077b9 articles.json (sha256 3b62b593bd752415...): 11 articles = ready stories, 24 reference URLs on 7 hosts robots-allowed, no quotes. Superseded once paths change to /articles/<slug>.html.
 - 3 Dec 01:30 UTC: cl-6.site keeps route /news/2026/12/<slug>/ (as articles.json); my path-change request withdrawn. Live picks (outbound titles) to be removed from the home in the next follow-up release (Editor ruling + Dinis rule), with the 491 figure, ai_map filter and the 47069f4 recount.
 - 3 Dec 01:31 UTC: Route SETTLED after crossed messages: /articles/<slug>.html, Editor af0ce32 (both reference dates added). Told site, dev, security, Editor.
+- 3 Dec 01:31 UTC: Editor and cl-6.site confirm the same route /articles/<slug>.html (Editor af0ce32, Site brief c7ff72f); 41077b9 superseded; build after security passes af0ce32.
