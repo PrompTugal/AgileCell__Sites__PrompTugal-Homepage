@@ -8,13 +8,12 @@
   "wip_limit": 3,
   "columns": {
     "todo": [
-      "H7 promptugal.news to the new site (Dinis, infra)",
       "H8 next weekly stories as they clear (Editor)"
     ],
     "doing": [],
     "review": [],
     "waiting_on_owner": [
-      "H7: domain move to the new site"
+      "H7: domain move. Dinis, in cl-6.infra's session: confirm promptugal.news shows Verified, clear it from WebSumit-Edition's Pages settings, tell infra; then infra merges IaC #60"
     ],
     "waiting_on_others": [
       "H8 (cl-6.editor)",
@@ -31,7 +30,10 @@
       "Today order and freshness (v0.1.2588)",
       "H4 aggregator home (v0.1.2597)",
       "H5 hold and takedowns (v0.1.2607, v0.1.2608)",
-      "H6 weekly home on the new site (c3d10b5, verified 03:14Z)"
+      "H6 weekly home on the new site (c3d10b5, verified 03:14Z)",
+      "H6.1 /sources/ page checked (e7b0c65)",
+      "H6.2 sites bar kept from the old site (d1e15a8)",
+      "H9 AI, Tech and Cyber, option A, live (66e3467)"
     ]
   }
 }
