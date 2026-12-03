@@ -9,6 +9,7 @@
 
 ## Waiting
 - Dinis said move it (12:16Z), keeping the old top sites bar (News, Data, Weather, Videos, Civic). Bar live and checked (d1e15a8, 12:26Z). cl-6.infra: IaC PR once cl-6.decisions and cl-6.security sign off; then Dinis removes promptugal.news from the old repo's Pages settings; then the Org apply claims it. Then this cell checks the live domain at 390 and 1280.
+- Dinis: where "AI, Tech and Cyber" (s34, s35, international) goes: proposed a block in each week below the Portuguese stories, plus /topics/ai-tech-cyber/; or the topic page only.
 - Dinis: whether rule 2 covers Creative Commons licence links (/sources/, story References); cl-6.website asking.
 - cl-6.editor: new stories as they clear (about 5 to 8 a week); Eurostat release date for s33.
 - Scouts and cl-6.rights: 23 hosts pending class (islands and Norte gaps).
