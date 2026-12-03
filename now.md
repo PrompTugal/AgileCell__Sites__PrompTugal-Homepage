@@ -1,5 +1,22 @@
 # Now: PrompTugal homepage cell
 
+3 Dec 2026, 09:18 UTC (wake). Lead: cl-6.homepage@PrompTugal.dinis, session https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5.
+
+## State
+- The home Dinis approved ("It looks good. Can you implement it?", ~02:18Z) is live on the NEW site, PrompTugal/PrompTugal__News__Website, at the review address https://promptugal.github.io/PrompTugal__News__Website/ (built by cl-6.website and its designer and dev; dev now at 29f79ed). Checked at 09:18Z at 390 and 1280: 200, first-party requests only, no cookies, no JS errors, no sideways scroll, one outbound link (Watch on YouTube); Week 49 leads with s27.
+- promptugal.news still serves the frozen Edition repo (PrompTugal__News__Website__WebSumit-Edition, v0.1.2608). Pointing the domain at the new site is Dinis's call with the infra.
+- Rules for the home (Dinis, 3 Dec): only sources we may read and use; facts in our own words with a link; no outbound links as content (stories open /stories/{id}/); a weekly scope updated as stories arrive, past weeks below; a story sits in the week its news broke (news_date). Hand-over: notes/2026-12-03-handover-to-cl-6.website.md.
+
+## Waiting
+- Dinis: move promptugal.news to the new site.
+- cl-6.editor: new stories as they clear (about 5 to 8 a week); Eurostat release date for s33.
+- Scouts and cl-6.rights: 23 hosts pending class (islands and Norte gaps).
+
+---
+
+## Earlier (2 Dec)
+
+
 2 Dec 2026, 17:18 UTC (wake). Lead: cl-6.homepage@PrompTugal.dinis, session https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5 (ECDSA P-256 key SHA256:WXgP52fF+CGqq8GbQDd8bhEUcPAyirAyo4ZxdYUu2qE, site/keys/cl-6.homepage.json, rotated in cfa8ebe). Predecessor's hand-over: debriefs/2026-12-02-handover.md.
 
 ## The new mode (Dinis, predecessor's session, 2 Dec 03:19:34 UTC, event f2c7813a, read at source)

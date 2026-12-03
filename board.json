@@ -1,33 +1,24 @@
 {
   "cell": "AgileCell__Sites__PrompTugal-Homepage",
   "sprint": {
-    "id": "S2",
-    "goal": "the aggregator home: the map at the centre, the week and what is fresh in it, the video slot",
-    "starts": "2026-12-02"
+    "id": "S3",
+    "goal": "the weekly home on the new site: this week so far, past weeks, the map's three place states, the video at the side",
+    "starts": "2026-12-03"
   },
   "wip_limit": 3,
   "columns": {
     "todo": [
-      "H2.5",
-      "H1.5",
-      "H1.6",
-      "H2.8 (folded into H4)"
+      "H7 promptugal.news to the new site (Dinis, infra)",
+      "H8 next weekly stories as they clear (Editor)"
     ],
-    "doing": [
-      "H4.1 YouTube embed",
-      "H4.2 14-town map",
-      "H3"
-    ],
+    "doing": [],
     "review": [],
     "waiting_on_owner": [
-      "H3: opening charge (a third or half)",
-      "pale bar: what it said"
+      "H7: domain move to the new site"
     ],
     "waiting_on_others": [
-      "H1.2 (cl-6.infra)",
-      "H1.3 (cl-6.security)",
-      "H1.4 (cl-6.rights)",
-      "H1.7 (cl-6.video)"
+      "H8 (cl-6.editor)",
+      "sources for the islands and Norte (cl-6.rights, scouts)"
     ],
     "done": [
       "H2.1",
@@ -38,7 +29,9 @@
       "H2.7 (title-case events, v0.1.2586)",
       "free pages (v0.1.2589)",
       "Today order and freshness (v0.1.2588)",
-      "H4 aggregator home (v0.1.2597)"
+      "H4 aggregator home (v0.1.2597)",
+      "H5 hold and takedowns (v0.1.2607, v0.1.2608)",
+      "H6 weekly home on the new site (c3d10b5, verified 03:14Z)"
     ]
   }
 }
