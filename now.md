@@ -8,7 +8,8 @@
 - Rules for the home (Dinis, 3 Dec): only sources we may read and use; facts in our own words with a link; no outbound links as content (stories open /stories/{id}/); a weekly scope updated as stories arrive, past weeks below; a story sits in the week its news broke (news_date). Hand-over: notes/2026-12-03-handover-to-cl-6.website.md.
 
 ## Waiting
-- Dinis: move promptugal.news to the new site.
+- Dinis said move it (12:16Z), keeping the old top sites bar (News, Data, Weather, Videos, Civic). cl-6.website: add the bar to the new site. cl-6.infra: move promptugal.news, bar first or together. Then this cell checks the live domain at 390 and 1280.
+- Dinis: whether rule 2 covers Creative Commons licence links (/sources/, story References); cl-6.website asking.
 - cl-6.editor: new stories as they clear (about 5 to 8 a week); Eurostat release date for s33.
 - Scouts and cl-6.rights: 23 hosts pending class (islands and Norte gaps).
 
