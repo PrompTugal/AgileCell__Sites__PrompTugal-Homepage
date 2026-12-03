@@ -8,7 +8,7 @@
 - Rules for the home (Dinis, 3 Dec): only sources we may read and use; facts in our own words with a link; no outbound links as content (stories open /stories/{id}/); a weekly scope updated as stories arrive, past weeks below; a story sits in the week its news broke (news_date). Hand-over: notes/2026-12-03-handover-to-cl-6.website.md.
 
 ## Waiting
-- Dinis said move it (12:16Z), keeping the old top sites bar (News, Data, Weather, Videos, Civic). Bar live and checked (d1e15a8, 12:26Z). cl-6.infra: IaC PR once cl-6.decisions and cl-6.security sign off; then Dinis removes promptugal.news from the old repo's Pages settings; then the Org apply claims it. Then this cell checks the live domain at 390 and 1280.
+- Dinis said move it (12:16Z), keeping the old top sites bar (News, Data, Weather, Videos, Civic). Bar live and checked (d1e15a8, 12:26Z). Domain: Dinis merges IaC #61 (infra key) after security passes it; infra rebases #60; security re-passes; Dinis, in infra's session, confirms Verified, removes the domain from WebSumit-Edition and says merge #60; Org apply claims it. Then this cell checks the live domain at 390 and 1280.
 - AI, Tech and Cyber: Dinis chose option A (12:52Z). Live with s34 and s35 (66e3467, Editor c3eedfe), checked 13:06Z. Items show once the Editor publishes s34, s35.
 - cl-6.editor: new stories as they clear (about 5 to 8 a week); Eurostat release date for s33.
 - Scouts and cl-6.rights: 23 hosts pending class (islands and Norte gaps).
