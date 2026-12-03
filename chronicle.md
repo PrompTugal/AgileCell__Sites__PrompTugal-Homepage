@@ -79,3 +79,4 @@
 - 3 Dec 01:42 UTC: Editor: map counts covered by Dinis's ruling (facts we produce), on two conditions: each counted source named and linked; no item titles on hover or in lists. Passed to dev to check.
 - 3 Dec 01:43 UTC: Dev map check: no item titles (pass); sources not named on the home (fail). Go given: /newsroom/sources/ to security and release, with a line under the map "Counts come from these sources: How we source". Takedown follow-up passed security, release.sh running.
 - 3 Dec 01:43 UTC: Security PASS Editor 8c67422 articles.json (sha256 2e1b83a8ac608026...): 11 released; facts_only references render name, link and dates only, never what_it_says. Passed to dev for the build.
+- 3 Dec 01:44 UTC: Editor adc7d02 removes what_it_says from facts_only references; build from adc7d02 once security passes (supersedes 8c67422). Editor sent it to site and dev directly.
