@@ -82,3 +82,4 @@
 - 3 Dec 01:44 UTC: Editor adc7d02 removes what_it_says from facts_only references; build from adc7d02 once security passes (supersedes 8c67422). Editor sent it to site and dev directly.
 - 3 Dec 01:44 UTC: Security PASS adc7d02 articles.json (sha256 c8a85e669eb30288...): what_it_says dropped from 20 facts_only references, kept on 4 ulisboa. Build file for dev.
 - 3 Dec 01:50 UTC: Editor batch 6 (4d0262d): 16 articles (s27-s31 new); to security, then dev. Asked the Editor whether s27 should lead (Dinis: start with the most up-to-date stories).
+- 3 Dec 01:51 UTC: Editor: s27 leads; order in articles.json "home" (bdd8779). Editor relays the maestro: "Edition repo is frozen and batches now go to cl-6.website". Unverified; asked the maestro. Held dev releases except the removal-only takedown.
