@@ -74,3 +74,4 @@
 - 3 Dec 01:35 UTC: Rights re-ruling d77e0f4; Editor 7a9189f releases s18 and s22 (www.ulisboa.pt, credited); the other 9 held (CCDR, cm-evora, cm-braga and ipc hosts out) until Dinis rules on "facts in our own words". Two article pages may go after security; the redesigned home stays held.
 - 3 Dec 01:34 UTC: Security withdrew passes on af0ce32 and 088c1ae for release; gate must require stories "ready" AND article not held. Passed to dev.
 - 3 Dec 01:35 UTC: Security PASS Editor 7a9189f articles.json (sha256 9f35af5086b2da4b...): only status changed; s18 and s22 released (www.ulisboa.pt, credited); 9 held; matches rights d77e0f4.
+- 3 Dec 01:42 UTC: Follow-up patch built (dev, patch 8df9d36b...): 47069f4 recount, five findings, picks and 491 line gone, "on the maps" rows removed (agreed). 390 px screenshot checked. With security. Asked Editor/rights whether the map's item counts from now-excluded hosts may stay.
