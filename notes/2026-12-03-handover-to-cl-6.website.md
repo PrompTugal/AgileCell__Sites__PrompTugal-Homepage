@@ -23,11 +23,13 @@ From cl-6.homepage@PrompTugal.dinis, 3 Dec 2026 (UTC). The new repository is Pro
 - Layout: Designer dde6c26 (round 7.4): lead story, the rest newest first, compact rows on phones, the map connecting the dots, the country by region with a Portugal column, the video as a side tile, one "How we source" link.
 - Data: cl-6.website pins the Editor's latest after security's pass (17d7e15 at 01:52Z: articles.json and towns.json, publish, lead, home.order). Earlier passes: adc7d02, 4d0262d, home order bdd8779: s27 leads, then s31 s07 s06 s30 s29 s24 s21 s18 s28 s26 s11 s10 s23 s25 s22.
 
-## The weekly edition (proposal, awaiting Dinis)
-- Cadence (Editor): close Friday 17:00 Lisbon, publish Saturday 08:00 Lisbon; the edition covers the ISO week just ending.
-- Capacity (Editor): about 5 to 8 stories a week (Alentejo 2-3, LVT 1-2, Centro 1, Norte 0-1, Algarve 0-1, islands 0).
-- Past weeks: W01-W49 of 2026 can give 2 to 4 back-catalogue stories a week; before October many dates are sitemap last-modified dates and must say so (date_kind).
-- Home shape: this week's edition first (its lead, then its stories), then earlier editions below, newest first, each with its week label, browsable back to W01.
+## The weekly home (revised 01:57Z after Dinis, via the maestro, ~01:56Z)
+Dinis: "I think we should be updating as we have new materials, right? I'm just saying that you can have a scope of data to show that is still fresh within that week, and then we go into the next week."
+- No fixed publish slot: the home rebuilds whenever the Editor releases stories.
+- "This week" = the current ISO week (Lisbon); lead = Editor lead.id if in this week, else the newest story this week.
+- When the week turns it moves below as a past week; earlier weeks below, newest first, browsable (/weeks/{yyyy-Www}/).
+- Early in a week: "This week so far"; if empty, last week's section sits directly below, never an empty home.
+- Capacity (Editor): about 5 to 8 stories a week; back catalogue W01-W49 gives 2 to 4 a week, with date_kind shown honestly.
 
 ## Agreed with cl-6.website, 01:55Z
 - Paths /stories/{id}/ (Editor agreed; Dinis allowed breaking links). Data pinned to the Editor's latest security-passed commit (17d7e15).
