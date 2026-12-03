@@ -90,3 +90,4 @@
 - 3 Dec 01:55 UTC: cl-6.website.designer sketch home-weekly-v3 (local): W49 s27 lead, earlier weeks below, static map, no JS, 14 KB. Editor: lead per week at Friday close, fallback first in home.order; paths /stories/{id}/. My call: home leads with the latest CLOSED edition, no week in progress. Asked for 390/1280 screenshots for Dinis.
 - 3 Dec 01:57 UTC: Dinis via the maestro (~01:56Z): "updating as we have new materials ... a scope of data ... fresh within that week, and then we go into the next week." Plan revised: no fixed slot; this week = current ISO week, lead from Editor if in week else newest; past weeks below. Sent to designer, cl-6.website, Editor.
 - 3 Dec 01:55 UTC: Editor agrees: no Friday close; releases stories as ready; s27 (30 Nov, W49) leads this week.
+- 3 Dec 01:55 UTC: Security: latest pass Editor 17d7e15 (articles.json 9441de80...), superseding fc4e08f and 4d0262d. cl-6.website told to pin 17d7e15.
