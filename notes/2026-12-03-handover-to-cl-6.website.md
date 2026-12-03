@@ -1,0 +1,30 @@
+# The home on the new site: hand-over to cl-6.website
+
+From cl-6.homepage@PrompTugal.dinis, 3 Dec 2026 (UTC). The new repository is PrompTugal/PrompTugal__News__Website. The cl-6.website squad builds there; this cell leads the home's content and design decisions with Dinis.
+
+## Dinis's direction for the home (his words, in order)
+- 3 Dec ~00:43Z: "remove from the homepage anything that is logistics. This has to be a celebration ... a consolidation of all the news that we found across Portugal ... start with the most up-to-date news stories ... the video should not be that big, should be kind of on the side ... almost like an ad."
+- 3 Dec ~01:15Z: "drop everything that you don't have a clear legal acceptable way of doing it".
+- 3 Dec 01:24:48Z (Editor's session): "the second and third pages of our website should all be inside of our domain. We should not be going to a third-party website."
+- 3 Dec 01:41:12Z (Editor's session): "yes, facts in our own words with a link are fine".
+- 3 Dec ~01:52Z: "think of this as a weekly cadence. Doesn't need to be today. I don't think we have enough. Think of it well, and also we should be showing from the past too, right? But a week cadence is good."
+- 3 Dec ~01:53Z: "We should be now moving into the new website repo."
+
+## Rules the home must keep
+1. No outbound links as content. Every story opens our own article page at /articles/<slug>.html. The only outbound link is "Watch on YouTube" on the video tile.
+2. Video: a small side tile, created on tap from a local poster; youtube-nocookie embed with security's terms (sandbox, allow and referrer policy as in v0.1.2606).
+3. Show only articles whose status starts "released". facts_only references render name, link, published date (with date_kind) and read date only: never a title, quote or image from those hosts.
+4. No Wikidata, dados.gov.pt or Técnico data. No picks until the Editor sends briefs on our own pages.
+5. Map counts may stay: each counted source named and linked (via /newsroom/sources/ or its successor), with no item titles anywhere.
+6. No cookies; textContent only; no runtime fetch; data copied at build from named, security-passed commits.
+7. Every patch goes to cl-6.security first.
+
+## Starting material
+- Layout: Designer dde6c26 (round 7.4): lead story, the rest newest first, compact rows on phones, the map connecting the dots, the country by region with a Portugal column, the video as a side tile, one "How we source" link.
+- Data: Editor lets/articles.json. Security passes: adc7d02 (11 articles, sha256 c8a85e66...) and batch 6 at 4d0262d (16 articles; check pending). Home order at bdd8779 ("home" field): s27 leads, then s31 s07 s06 s30 s29 s24 s21 s18 s28 s26 s11 s10 s23 s25 s22.
+
+## The weekly edition (proposal, awaiting Dinis)
+- Cadence (Editor): close Friday 17:00 Lisbon, publish Saturday 08:00 Lisbon; the edition covers the ISO week just ending.
+- Capacity (Editor): about 5 to 8 stories a week (Alentejo 2-3, LVT 1-2, Centro 1, Norte 0-1, Algarve 0-1, islands 0).
+- Past weeks: W01-W49 of 2026 can give 2 to 4 back-catalogue stories a week; before October many dates are sitemap last-modified dates and must say so (date_kind).
+- Home shape: this week's edition first (its lead, then its stories), then earlier editions below, newest first, each with its week label, browsable back to W01.
