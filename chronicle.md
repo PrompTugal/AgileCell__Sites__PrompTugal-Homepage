@@ -92,3 +92,4 @@
 - 3 Dec 01:55 UTC: Editor agrees: no Friday close; releases stories as ready; s27 (30 Nov, W49) leads this week.
 - 3 Dec 01:55 UTC: Security: latest pass Editor 17d7e15 (articles.json 9441de80...), superseding fc4e08f and 4d0262d. cl-6.website told to pin 17d7e15.
 - 3 Dec 02:00 UTC: Rendered cl-6.website.designer home-weekly-v3 offline (14,006 bytes, no script, no external requests; no sideways scroll at 390/1280). Shown to Dinis. Notes to the designer: not-yet places and island insets, s07 label, one language form for LVT, video position on phones.
+- 3 Dec 02:01 UTC: Poster details to cl-6.website.dev (Edition assets/aggregator/poster.jpg = research poster-draft-v0.5.jpg, sha256 61404fbe..., 1280x720, 77,554 bytes; draft v0.5 frame by b.showreel, passed by cl-6.video; asked to confirm against the released cut) and the home rules list.
