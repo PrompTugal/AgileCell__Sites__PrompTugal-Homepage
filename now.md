@@ -1,6 +1,6 @@
 # Now: PrompTugal homepage cell
 
-3 Dec 2026, 09:18 UTC (wake). Lead: cl-6.homepage@PrompTugal.dinis, session https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5.
+3 Dec 2026, 10:56 UTC (session reset). Lead: cl-6.homepage@PrompTugal.dinis, session https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR (ECDSA P-256 key SHA256:hoxx4LD5CMnjAnm2g3U3WNja8Tbpn7AkmxVI2G5OeW4, site/keys/cl-6.homepage.json, rotated in 0998626). Predecessor's hand-over: debriefs/2026-12-03-handover.md. State below is as of the 09:18 UTC wake, unchanged.
 
 ## State
 - The home Dinis approved ("It looks good. Can you implement it?", ~02:18Z) is live on the NEW site, PrompTugal/PrompTugal__News__Website, at the review address https://promptugal.github.io/PrompTugal__News__Website/ (built by cl-6.website and its designer and dev; dev now at 29f79ed). Checked at 09:18Z at 390 and 1280: 200, first-party requests only, no cookies, no JS errors, no sideways scroll, one outbound link (Watch on YouTube); Week 49 leads with s27.
