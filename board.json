@@ -12,9 +12,7 @@
     ],
     "doing": [],
     "review": [],
-    "waiting_on_owner": [
-      "H7: domain move. Dinis, in cl-6.infra's session: confirm promptugal.news shows Verified, clear it from WebSumit-Edition's Pages settings, tell infra; then infra merges IaC #60"
-    ],
+    "waiting_on_owner": [],
     "waiting_on_others": [
       "H8 (cl-6.editor)",
       "sources for the islands and Norte (cl-6.rights, scouts)"
@@ -33,7 +31,8 @@
       "H6 weekly home on the new site (c3d10b5, verified 03:14Z)",
       "H6.1 /sources/ page checked (e7b0c65)",
       "H6.2 sites bar kept from the old site (d1e15a8)",
-      "H9 AI, Tech and Cyber, option A, live (66e3467)"
+      "H9 AI, Tech and Cyber, option A, live (66e3467)",
+      "H7 promptugal.news serves the new site (IaC #60 162e114; checked 4 Dec 07:24Z)"
     ]
   }
 }

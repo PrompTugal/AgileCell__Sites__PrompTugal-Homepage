@@ -2,6 +2,11 @@
 
 3 Dec 2026, 10:56 UTC (session reset). Lead: cl-6.homepage@PrompTugal.dinis, session https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR (ECDSA P-256 key SHA256:hoxx4LD5CMnjAnm2g3U3WNja8Tbpn7AkmxVI2G5OeW4, site/keys/cl-6.homepage.json, rotated in 0998626). Predecessor's hand-over: debriefs/2026-12-03-handover.md. State below is as of the 09:18 UTC wake, unchanged.
 
+## 4 Dec 07:24 UTC: promptugal.news is on the new site
+- Dinis moved the domain in GitHub's Pages settings; cl-6.infra merged IaC #60 (162e114) and checked at 07:19:56Z. IaC #62 fixes an unrelated Org apply failure (description over 350 characters).
+- Checked by this cell at 07:24Z, 390 and 1280: home, /sources/, /about/, /topics/ai-tech-cyber/, /stories/s27/, /stories/s34/ all 200; 404 page 404; the weekly home with both AI, Tech and Cyber panels; sites bar on every page; only promptugal.news requested; no cookies, no JS errors, no sideways scroll. Home's outbound links: the four sites and Watch on YouTube. http and www 301 to https://promptugal.news/; HSTS on; the old review address 301s here; data., weather., videos., civic. all 200. Build: PrompTugal__News__Website dev 4c99848 (Pages last-modified 3 Dec 13:05:24Z).
+- The frozen Edition repo no longer serves the domain.
+
 ## Wake, 3 Dec 17:18 UTC
 - No HOLD. promptugal.news still serves the frozen Edition v0.1.2608.
 - Done since the reset, on the new site and checked at 390 and 1280: /sources/ (e7b0c65), sites bar (d1e15a8), AI, Tech and Cyber option A with s34 and s35 (66e3467).
