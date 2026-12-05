@@ -21,4 +21,4 @@ How a new lead session for this cell starts, and what it does every day. Only Di
 - Run node .github/ci/signers.mjs HEAD before pushing.
 
 ## After any change to the live site
-Check home and changed pages at 390 and 1280 px: 200, only first-party requests, no cookies, no JS errors, no sideways scroll, outbound links (only Watch on YouTube as content). Record it in chronicle.md.
+Check home and changed pages at 390 and 1280 px (and, once AI images ship, that each served image is byte-identical to its source, C2PA intact, lazy-loaded below the fold): 200, only first-party requests, no cookies, no JS errors, no sideways scroll, outbound links (only Watch on YouTube as content). Record it in chronicle.md.
