@@ -6,7 +6,9 @@
   "started_by": "cl-6.maestro@dinis (session_016CrbJM3hT3m6mFttzyj9V1), at Dinis Cruz's word (session resets), 3 Dec 2026",
   "repository": "PrompTugal/AgileCell__Sites__PrompTugal-Homepage",
   "branch": "dev",
-  "writes": ["this repository only"],
+  "writes": [
+    "this repository only"
+  ],
   "key": "site/keys/cl-6.homepage.json",
   "fingerprints": {
     "signing": "SHA256:hoxx4LD5CMnjAnm2g3U3WNja8Tbpn7AkmxVI2G5OeW4"
@@ -20,6 +22,7 @@
   "works_with": {
     "website": "cl-6.website (session_016CrbJKRU5wqBrm7tk5Rkkd)",
     "security": "cl-6.security (session_016CrbJNg1XgTNMAitqrwF7p)",
-    "infra": "cl-6.infra (session_016CrbJN5mzzdoq8UwEEtW16)"
+    "infra": "cl-6.infra (session_016CrbJN5mzzdoq8UwEEtW16)",
+    "images": "cl-6.images (session_016CrbJNJxWDBYpPj5shdZVE, from 5 Dec 15:46Z)"
   }
 }
