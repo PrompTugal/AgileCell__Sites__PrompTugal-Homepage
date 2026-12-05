@@ -3,6 +3,13 @@
 3 Dec 2026, 10:56 UTC (session reset). Lead: cl-6.homepage@PrompTugal.dinis, session https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR (ECDSA P-256 key SHA256:hoxx4LD5CMnjAnm2g3U3WNja8Tbpn7AkmxVI2G5OeW4, site/keys/cl-6.homepage.json, rotated in 0998626). Predecessor's hand-over: debriefs/2026-12-03-handover.md. State below is as of the 09:18 UTC wake, unchanged.
 
 
+
+## Wake, 5 Dec 17:17 UTC
+- No HOLD. Live home rechecked at 390 and 1280 (home, /sources/, /stories/s27/): all pass; six-card data band live since 15:56Z (cl-6.website 59194ce).
+- Moved since 09:17Z: H13 data band done; H14 images cell started by cl-6.maestro (cl-6.images, session_016CrbJNJxWDBYpPj5shdZVE), house style v0 and four s27 examples with Dinis (https://claude.ai/artifact/33sSrzt54z75kbq6ViWmyi); C2PA rule for AI images noted (raw files only, byte-identical check).
+- cl-6.images is idle, waiting on its own repo (infra), Dinis's pick (A to D, red, dark) and a generation quote option it sent to the maestro.
+- Waiting on Dinis: infographic direction; R1 (IPMA); R19 (Tavira, Teatro das Figuras); Explore go-live; site colour; Higgsfield key in the images cell's environment.
+
 ## Wake, 5 Dec 09:17 UTC
 - No HOLD. Home v2 option A complete and live since 02:10Z (cl-6.website 3ade9ba); rechecked at 09:17Z at 390 and 1280 (home, /sources/, /stories/s27/): all 200, first-party only, no cookies or JS errors, no sideways scroll, links within the rules, no uncleared sources. Recorded 8478443.
 - Did not pull PrompTugal__News__Website: Dinis said not to open other repos (4 Dec); cl-6.website reports its commits.
