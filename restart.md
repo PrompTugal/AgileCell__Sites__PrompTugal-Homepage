@@ -13,7 +13,7 @@ How a new lead session for this cell starts, and what it does every day. Only Di
 1. When Dinis decides or acts in this session: message the maestro at once with his words quoted, this session's link, the event id and the time (date -u), and what was done; send the same to cl-6.decisions (https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X) to record.
 2. When a piece of work is finished, started or blocked: one line to the maestro with the commit or link and what waits on whom.
 3. Keep agent.json and now.md current. Do not wait to be asked.
-4. Session title (Dinis, 4 Dec; guidance 6b, 6438d9b): "<health> <activity> <role> <name>: <what>". Health 🟢 healthy, 🟣 onboarding, 🟡 needs Dinis here, 🔴 stuck or serious block, ⚫ archiving. Activity ▶️ working, 🙋 needs Dinis here, ⏳ waiting on an agent, 💤 idle, ⏸️ paused (📬 only while an answer to Dinis is unseen). Keep it current.
+4. Session title (Dinis, 4 Dec; maestro guidance 6b, SovereignWebsite/Site__Agent__Maestro__Claude__6 site/factory/dinis-cruz/account-f/guidance/session-reset-and-start.md, 6438d9b and 5c6dc4d): "<health> <activity> <role emoji> <exact agent name>: <what it does or waits on>". Health 🟢 healthy, 🟣 onboarding, 🟡 needs Dinis in this session, 🔴 stuck, ⚫ archiving. Activity ▶️ working, 🙋 needs Dinis here, ⏳ waiting on an agent, 💤 idle, ⏸️ paused, with 📬 after it while an answer to Dinis is unseen. This cell's role emoji is 🏠; the name is cl-6.homepage@PrompTugal.dinis. 🟡 and 🙋 only while Dinis owes an answer; once he has answered, drop them. Update the title first whenever Dinis writes in this session.
 
 ## Every commit
 - dev only. Signed with the lead's key: git -c gpg.format=ssh -c gpg.ssh.program=ssh-keygen -c user.signingkey=<scratchpad key> commit -S
