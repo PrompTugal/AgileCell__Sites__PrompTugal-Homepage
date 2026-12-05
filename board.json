@@ -11,8 +11,7 @@
       "H8 next weekly stories as they clear (Editor)"
     ],
     "doing": [
-      "H12 3 or 4 colourful home design experiments (cl-6.website.designer)",
-      "H13 data band back on the home: the six-box card style Dinis likes, cleared figures only (Dinis 5 Dec 15:44Z; cl-6.website)"
+      "H12 3 or 4 colourful home design experiments (cl-6.website.designer)"
     ],
     "review": [],
     "waiting_on_owner": [],
@@ -38,7 +37,8 @@
       "H9 AI, Tech and Cyber, option A, live (66e3467)",
       "H7 promptugal.news serves the new site (IaC #60 162e114; checked 4 Dec 07:24Z)",
       "H10 home v2 option A complete (3ade9ba, checked 5 Dec 02:15Z)",
-      "H11 strap and How we made this live (3ade9ba)"
+      "H11 strap and How we made this live (3ade9ba)",
+      "H13 six-card data band live (cl-6.website 59194ce, checked 5 Dec 15:56Z)"
     ]
   }
 }
