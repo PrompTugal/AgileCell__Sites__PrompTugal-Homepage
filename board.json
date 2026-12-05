@@ -11,8 +11,6 @@
       "H8 next weekly stories as they clear (Editor)"
     ],
     "doing": [
-      "H10 home v2: option A Broadsheet chosen (Dinis 5 Dec 01:39Z); cl-6.website.dev building it",
-      "H11 new strap and How we made this: sourced by AI agents, written by agents and humans, Dinis as editor (cl-6.editor, then rights and security)",
       "H12 3 or 4 colourful home design experiments (cl-6.website.designer)"
     ],
     "review": [],
@@ -36,7 +34,9 @@
       "H6.1 /sources/ page checked (e7b0c65)",
       "H6.2 sites bar kept from the old site (d1e15a8)",
       "H9 AI, Tech and Cyber, option A, live (66e3467)",
-      "H7 promptugal.news serves the new site (IaC #60 162e114; checked 4 Dec 07:24Z)"
+      "H7 promptugal.news serves the new site (IaC #60 162e114; checked 4 Dec 07:24Z)",
+      "H10 home v2 option A complete (3ade9ba, checked 5 Dec 02:15Z)",
+      "H11 strap and How we made this live (3ade9ba)"
     ]
   }
 }
