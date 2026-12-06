@@ -4,6 +4,12 @@
 
 
 
+
+## Wake, 6 Dec 09:17 UTC
+- No HOLD. Live site rechecked at 390 and 1280 (home, /sources/, /stories/s27/): all pass.
+- Nothing moved overnight in this cell. cl-6.images (idle since 20:51Z) now waits on Dinis for three things: its repository name (releases infra's IaC #66), a quote option for the smaller s27 images, and the infographic pick (A to D).
+- Waiting on Dinis as before: R1 (IPMA), R19 (Tavira, Teatro das Figuras), Explore go-live, site colour, Higgsfield key in the images cell's environment.
+
 ## Wake, 5 Dec 17:17 UTC
 - No HOLD. Live home rechecked at 390 and 1280 (home, /sources/, /stories/s27/): all pass; six-card data band live since 15:56Z (cl-6.website 59194ce).
 - Moved since 09:17Z: H13 data band done; H14 images cell started by cl-6.maestro (cl-6.images, session_016CrbJNJxWDBYpPj5shdZVE), house style v0 and four s27 examples with Dinis (https://claude.ai/artifact/33sSrzt54z75kbq6ViWmyi); C2PA rule for AI images noted (raw files only, byte-identical check).
