@@ -5,6 +5,13 @@
 
 
 
+
+## Wake, 7 Dec 09:17 UTC
+- No HOLD. Live site rechecked at 390 and 1280 (home, /sources/, /stories/s27/): all pass.
+- 01:16Z: security S-2026-12-07-b (shared platform signing key in the global git config) checked; no commit of this cell used it; local signing config set (fe78a8b).
+- cl-6.images now has its own repository (PrompTugal/agilecell__media__promptugal-images) and is idle, waiting on Dinis in its own session: a signing choice, a vault name, B or C, a quote option and the infographic pick (A to D).
+- Waiting on Dinis as before: R1 (IPMA), R19 (Tavira, Teatro das Figuras), Explore go-live, site colour.
+
 ## Wake, 6 Dec 09:17 UTC
 - No HOLD. Live site rechecked at 390 and 1280 (home, /sources/, /stories/s27/): all pass.
 - Nothing moved overnight in this cell. cl-6.images (idle since 20:51Z) now waits on Dinis for three things: its repository name (releases infra's IaC #66), a quote option for the smaller s27 images, and the infographic pick (A to D).
