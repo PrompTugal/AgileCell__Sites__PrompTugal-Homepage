@@ -18,7 +18,7 @@ How a new lead session for this cell starts, and what it does every day. Only Di
 ## Every commit
 - dev only. Signed with the lead's key: git -c gpg.format=ssh -c gpg.ssh.program=ssh-keygen -c user.signingkey=<scratchpad key> commit -S
 - Trailers: Agent: cl-6.homepage@PrompTugal.dinis, Claude-Session: <this session's URL>, For: Dinis Cruz.
-- Run node .github/ci/signers.mjs HEAD before pushing.
+- Run node .github/ci/signers.mjs HEAD before pushing, and check git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=/dev/null verify-commit HEAD shows this session's fingerprint, never SHA256:32dP45eS (security S-2026-12-07-b: the container's global gpg.ssh.program=/tmp/code-sign signs with a shared platform key). Set gpg.format, gpg.ssh.program=ssh-keygen and user.signingkey locally in the repository.
 
 ## After any change to the live site
 Check home and changed pages at 390 and 1280 px (and, once AI images ship, that each served image is byte-identical to its source, C2PA intact, lazy-loaded below the fold): 200, only first-party requests, no cookies, no JS errors, no sideways scroll, outbound links (only Watch on YouTube as content). Record it in chronicle.md.
