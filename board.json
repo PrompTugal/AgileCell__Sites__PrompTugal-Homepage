@@ -25,8 +25,7 @@
       "H17 Dinis's articles under his byline: ATM (his yes to cl-6.editor about 00:25Z), the payment desk and Who wrote this (his yes here 00:43Z, event 74da095c); each through the correspondent desk and his sign-off (cl-6.editor); byline field (cl-6.website)",
       "H20 data into stories: cl-6.editor plan 12 Dec: T-0001 Portugal cyber incidents draft by 03:00Z, ATM draft by 05:00Z, Lagos what's on today, then payment desk and Who wrote this; blockers: cl-6.cyber lost read grants 10 Dec, IPMA free page and R19 wait on Dinis, KEV on rights for stories, abp P93 for official sources",
       "H16.1 scheduled build 07:20 and 18:20 UTC (abp P91/P92, cl-6.security); until then pins moved by hand after each release (cl-6.website)",
-      "H23 IPMA on never-charged pages (R1 answered) and Tavira and Teatro das Figuras listings if their terms allow (R19 answered): cl-6.rights to confirm, then cl-6.data and cl-6.editor",
-      "H25 admin page with the ChatGPT design prompt (notes/2026-12-12-chatgpt-design-prompt.md): cl-6.website; cl-6.chatgpt (session_016CrbJKd4qimeHCTBi6mMdD) is the bridge, has the prompt, needs Dinis yes in its own session"
+      "H23 IPMA on never-charged pages (R1 answered) and Tavira and Teatro das Figuras listings if their terms allow (R19 answered): cl-6.rights to confirm, then cl-6.data and cl-6.editor"
     ],
     "done": [
       "H2.1",
@@ -50,7 +49,8 @@
       "H19 strategy read (Dinis, 11 Dec): strategy-reading.md, role.md, restart.md",
       "H15 Explore live as the home's 'Explore everything we hold' section (cl-6.website 8da6a79, security 196d181, checked 12 Dec 00:47Z)",
       "H16 home never empty and on current data (8da6a79; cards read 11 Dec 18:04, Latest stories 30 Nov to 6 Dec, checked 12 Dec 00:47Z)",
-      "H22 Home v3 live (cl-6.website a1e26b9 and 69a1d34, security passed; checked 12 Dec 02:17Z at 390 and 1280)"
+      "H22 Home v3 live (cl-6.website a1e26b9 and 69a1d34, security passed; checked 12 Dec 02:17Z at 390 and 1280)",
+      "H25 ChatGPT design prompt at https://promptugal.news/admin/design-prompt/ (cl-6.website 5ebc8fe; checked 12 Dec 03:09Z); ChatGPT bridge cl-6.chatgpt needs Dinis's yes in its session"
     ]
   }
 }
