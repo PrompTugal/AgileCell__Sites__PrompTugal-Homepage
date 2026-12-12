@@ -14,16 +14,15 @@
       "H12 3 or 4 colourful home design experiments (cl-6.website.designer)"
     ],
     "review": [],
-    "waiting_on_owner": [
-      "H17 Dinis's own articles: found by cl-6.editor in the retired Web Summit edition (3 his own or briefed: the payment desk, who wrote this, ATM mark-up); Editor 499cc59 proposes re-running them under his byline; needs his yes (ATM first)"
-    ],
+    "waiting_on_owner": [],
     "waiting_on_others": [
       "H8 (cl-6.editor)",
       "sources for the islands and Norte (cl-6.rights, scouts)",
       "H14 images and infographics cell started by cl-6.maestro: cl-6.images (session_016CrbJNJxWDBYpPj5shdZVE); house style and 3 or 4 examples on s27 for Dinis, through this cell",
       "H15 Explore live (Dinis 12 Dec 00:20Z, event c59766aa): cl-6.website, security pass first",
       "H16 home current and never empty: rebuild after each 07:03 and 18:03 release, guard on stale cards and masthead, fallback to the latest stories (cl-6.website; live home is a 7 Dec build, cards read 4 Dec)",
-      "H18 synthetic readers on a schedule (cl-6.maestro; cl-6.reader blocked on Dinis)"
+      "H18 synthetic readers: none run on account F; cl-6.maestro asks Dinis who runs them",
+      "H17 Dinis's ATM piece re-run under the correspondent desk (his yes to cl-6.editor, about 00:25Z); the other two wait on him; byline field from cl-6.website"
     ],
     "done": [
       "H2.1",
