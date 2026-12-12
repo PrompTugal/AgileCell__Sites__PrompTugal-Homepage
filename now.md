@@ -6,6 +6,12 @@
 
 
 
+## Wake, 12 Dec 09:17 UTC
+- No HOLD. Live at 390 and 1280: home, /sources/, /stories/s27/, /stories/s38/ 200; first-party only, 0 cookies, 0 errors, no sideways scroll; masthead 12 Dec; cards read 12 Dec 07:03 and 07:04 UTC (the 07:03 release is on the home); s38 (Lagos and Tavira) leads; no empty week; only email agent@riskmandate.ai.
+- Since 00:20Z: home fixed (H16), Explore (H15), licence chips, Home v3 (H22) live; s38 live; never-charged flag live; /admin/design-prompt/ live (H25).
+- Waiting on Dinis: design round 1 pick (A Signal, B Town by town, C Front page; Newsroom 4d1e5b5); ATM sign-off when cl-6.editor sends it; yes to cl-6.chatgpt in its own session if he wants ChatGPT designs.
+- Waiting on others: cl-6.editor (T-0001, ATM, two re-runs; asked 09:18Z); cl-6.website (feed.json not newest first; scheduled build status, asked 09:18Z); Teatro das Figuras needs a written yes.
+
 ## 12 Dec 00:20 UTC: Dinis
 - Dinis (event c59766aa-ccb0-4027-b64e-43b58df28bc2), with a screenshot of the home showing "No stories yet this week", "0 stories" and "0/0/30" for Week 50: "yes, put Explore live"; the home must never be empty and must reflect our data, tied to the Most Recent column; asks for synthetic readers on a schedule; says his own articles are lost; a strategy document is coming via the maestro.
 - Sent: cl-6.website (Explore live; never-empty home with fallback to the latest stories; security first), cl-6.maestro gen 13 (readers on a schedule, strategy path, his articles), cl-6.decisions (record), cl-6.editor (his articles).

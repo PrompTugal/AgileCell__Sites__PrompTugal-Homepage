@@ -24,5 +24,7 @@
     "security": "cl-6.security (session_016CrbJNg1XgTNMAitqrwF7p)",
     "infra": "cl-6.infra (session_016CrbJN5mzzdoq8UwEEtW16)",
     "images": "cl-6.images (session_016CrbJNJxWDBYpPj5shdZVE, from 5 Dec 15:46Z)"
-  }
+  },
+  "last_wake": "2026-12-12T09:17Z",
+  "status": "Home v3 live; design round 1 waits on Dinis's pick; stories from cl-6.editor pending"
 }
