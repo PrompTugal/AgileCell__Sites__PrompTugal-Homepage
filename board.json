@@ -11,8 +11,7 @@
       "H8 next weekly stories as they clear (Editor)"
     ],
     "doing": [
-      "H12 3 or 4 colourful home design experiments (cl-6.website.designer)",
-      "H22 Home v3 build (Dinis yes 01:52Z, event 9ac9e44d): mock Newsroom b339e6c; Join us = Get in touch, agent@riskmandate.ai, the contact on every page (cl-6.website, security first)"
+      "H12 3 or 4 colourful home design experiments (cl-6.website.designer)"
     ],
     "review": [],
     "waiting_on_owner": [],
@@ -47,7 +46,8 @@
       "H13 six-card data band live (cl-6.website 59194ce, checked 5 Dec 15:56Z)",
       "H19 strategy read (Dinis, 11 Dec): strategy-reading.md, role.md, restart.md",
       "H15 Explore live as the home's 'Explore everything we hold' section (cl-6.website 8da6a79, security 196d181, checked 12 Dec 00:47Z)",
-      "H16 home never empty and on current data (8da6a79; cards read 11 Dec 18:04, Latest stories 30 Nov to 6 Dec, checked 12 Dec 00:47Z)"
+      "H16 home never empty and on current data (8da6a79; cards read 11 Dec 18:04, Latest stories 30 Nov to 6 Dec, checked 12 Dec 00:47Z)",
+      "H22 Home v3 live (cl-6.website a1e26b9 and 69a1d34, security passed; checked 12 Dec 02:17Z at 390 and 1280)"
     ]
   }
 }
