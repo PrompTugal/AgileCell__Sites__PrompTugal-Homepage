@@ -22,7 +22,8 @@
       "H15 Explore live (Dinis 12 Dec 00:20Z, event c59766aa): cl-6.website, security pass first",
       "H16 home current and never empty: rebuild after each 07:03 and 18:03 release, guard on stale cards and masthead, fallback to the latest stories (cl-6.website; live home is a 7 Dec build, cards read 4 Dec)",
       "H18 synthetic readers: none run on account F; cl-6.maestro asks Dinis who runs them",
-      "H17 Dinis's ATM piece re-run under the correspondent desk (his yes to cl-6.editor, about 00:25Z); the other two wait on him; byline field from cl-6.website"
+      "H17 Dinis's articles under his byline: ATM (his yes to cl-6.editor about 00:25Z), the payment desk and Who wrote this (his yes here 00:43Z, event 74da095c); each through the correspondent desk and his sign-off (cl-6.editor); byline field (cl-6.website)",
+      "H20 why the data is not becoming stories: no story since 6 Dec while cl-6.data releases twice a day (asked cl-6.editor and cl-6.data, 00:44Z)"
     ],
     "done": [
       "H2.1",
