@@ -9,6 +9,7 @@
 ## 12 Dec 00:20 UTC: Dinis
 - Dinis (event c59766aa-ccb0-4027-b64e-43b58df28bc2), with a screenshot of the home showing "No stories yet this week", "0 stories" and "0/0/30" for Week 50: "yes, put Explore live"; the home must never be empty and must reflect our data, tied to the Most Recent column; asks for synthetic readers on a schedule; says his own articles are lost; a strategy document is coming via the maestro.
 - Sent: cl-6.website (Explore live; never-empty home with fallback to the latest stories; security first), cl-6.maestro gen 13 (readers on a schedule, strategy path, his articles), cl-6.decisions (record), cl-6.editor (his articles).
+- 00:30Z: strategy read (strategy-reading.md, role.md, restart.md). The live home is a 7 Dec build (cards read 4 Dec); cl-6.website asked to rebuild after each release with a staleness guard.
 - Live check now fails on "No stories yet" or "0 stories"; it fails on the home at 390 and 1280 today, as in his screenshot. My earlier checks missed this: they counted figures, not the week band.
 
 ## Wake, 7 Dec 09:17 UTC
