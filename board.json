@@ -14,9 +14,7 @@
       "H12 3 or 4 colourful home design experiments (cl-6.website.designer)"
     ],
     "review": [],
-    "waiting_on_owner": [
-      "H24 design round 1 (cl-6.newsroom.designer, Newsroom 4d1e5b5, with security): A Signal, B Town by town, C Front page; Dinis to pick one or mix two; round 2 refines"
-    ],
+    "waiting_on_owner": [],
     "waiting_on_others": [
       "H8 (cl-6.editor)",
       "sources for the islands and Norte (cl-6.rights, scouts)",
@@ -25,7 +23,9 @@
       "H17 Dinis's articles under his byline: ATM (his yes to cl-6.editor about 00:25Z), the payment desk and Who wrote this (his yes here 00:43Z, event 74da095c); each through the correspondent desk and his sign-off (cl-6.editor); byline field (cl-6.website)",
       "H20 data into stories: cl-6.editor plan 12 Dec: T-0001 Portugal cyber incidents draft by 03:00Z, ATM draft by 05:00Z, Lagos what's on today, then payment desk and Who wrote this; blockers: cl-6.cyber lost read grants 10 Dec, IPMA free page and R19 wait on Dinis, KEV on rights for stories, abp P93 for official sources",
       "H16.1 scheduled build 07:20 and 18:20 UTC (abp P91/P92, cl-6.security); until then pins moved by hand after each release (cl-6.website)",
-      "H23 IPMA on never-charged pages (R1 answered) and Tavira and Teatro das Figuras listings if their terms allow (R19 answered): cl-6.rights to confirm, then cl-6.data and cl-6.editor"
+      "H23 IPMA on never-charged pages (R1 answered) and Tavira and Teatro das Figuras listings if their terms allow (R19 answered): cl-6.rights to confirm, then cl-6.data and cl-6.editor",
+      "H24 design round 2 on B, Town by town (Dinis 13:21Z, event ded4d4d6): cl-6.newsroom.designer",
+      "H26 admin section: /admin/ as an unlisted index (design prompt, design rounds, strategy, feeds, register, build status): cl-6.website, security first"
     ],
     "done": [
       "H2.1",
