@@ -29,3 +29,8 @@
 ## For Dinis to pick
 - Chip: "Cyber" alone, or keep "AI, Tech and Cyber".
 - The band: under Stories (as above), or higher, under the data cards.
+
+## Agreed with cl-6.editor and cl-6.website (14:56Z)
+- The home strip: up to three cyber story cards, newest first, shown only when the section has a released story from the last 7 days, hidden otherwise (no fallback). Event dates only on /cyber/events/, not on the home.
+- Check level 2 or above; the correspondent's pieces show only at level 3 (Dinis's sign-off) in their first month.
+- First running story: T-0001 (s36), once Dinis answers the EPAL question.
