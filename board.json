@@ -19,11 +19,10 @@
       "H8 (cl-6.editor)",
       "sources for the islands and Norte (cl-6.rights, scouts)",
       "H14 images and infographics cell started by cl-6.maestro: cl-6.images (session_016CrbJNJxWDBYpPj5shdZVE); house style and 3 or 4 examples on s27 for Dinis, through this cell",
-      "H15 Explore live (Dinis 12 Dec 00:20Z, event c59766aa): cl-6.website, security pass first",
-      "H16 home current and never empty: rebuild after each 07:03 and 18:03 release, guard on stale cards and masthead, fallback to the latest stories (cl-6.website; live home is a 7 Dec build, cards read 4 Dec)",
       "H18 synthetic readers: none run on account F; cl-6.maestro asks Dinis who runs them",
       "H17 Dinis's articles under his byline: ATM (his yes to cl-6.editor about 00:25Z), the payment desk and Who wrote this (his yes here 00:43Z, event 74da095c); each through the correspondent desk and his sign-off (cl-6.editor); byline field (cl-6.website)",
-      "H20 why the data is not becoming stories: no story since 6 Dec while cl-6.data releases twice a day (asked cl-6.editor and cl-6.data, 00:44Z)"
+      "H20 why the data is not becoming stories: no story since 6 Dec while cl-6.data releases twice a day (asked cl-6.editor and cl-6.data, 00:44Z)",
+      "H16.1 scheduled build 07:20 and 18:20 UTC (abp P91/P92, cl-6.security); until then pins moved by hand after each release (cl-6.website)"
     ],
     "done": [
       "H2.1",
@@ -44,7 +43,9 @@
       "H10 home v2 option A complete (3ade9ba, checked 5 Dec 02:15Z)",
       "H11 strap and How we made this live (3ade9ba)",
       "H13 six-card data band live (cl-6.website 59194ce, checked 5 Dec 15:56Z)",
-      "H19 strategy read (Dinis, 11 Dec): strategy-reading.md, role.md, restart.md"
+      "H19 strategy read (Dinis, 11 Dec): strategy-reading.md, role.md, restart.md",
+      "H15 Explore live as the home's 'Explore everything we hold' section (cl-6.website 8da6a79, security 196d181, checked 12 Dec 00:47Z)",
+      "H16 home never empty and on current data (8da6a79; cards read 11 Dec 18:04, Latest stories 30 Nov to 6 Dec, checked 12 Dec 00:47Z)"
     ]
   }
 }
