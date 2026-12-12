@@ -11,8 +11,7 @@
       "H8 next weekly stories as they clear (Editor)"
     ],
     "doing": [
-      "H12 3 or 4 colourful home design experiments (cl-6.website.designer)",
-      "H27 build B1 Postcard (Newsroom c086c22) and link /admin/ from the home (Dinis 13:29Z, event ced972fc): cl-6.website, security first"
+      "H12 3 or 4 colourful home design experiments (cl-6.website.designer)"
     ],
     "review": [],
     "waiting_on_owner": [],
@@ -49,7 +48,8 @@
       "H15 Explore live as the home's 'Explore everything we hold' section (cl-6.website 8da6a79, security 196d181, checked 12 Dec 00:47Z)",
       "H16 home never empty and on current data (8da6a79; cards read 11 Dec 18:04, Latest stories 30 Nov to 6 Dec, checked 12 Dec 00:47Z)",
       "H22 Home v3 live (cl-6.website a1e26b9 and 69a1d34, security passed; checked 12 Dec 02:17Z at 390 and 1280)",
-      "H25 ChatGPT design prompt at https://promptugal.news/admin/design-prompt/ (cl-6.website 5ebc8fe; checked 12 Dec 03:09Z); ChatGPT bridge cl-6.chatgpt needs Dinis's yes in its session"
+      "H25 ChatGPT design prompt at https://promptugal.news/admin/design-prompt/ (cl-6.website 5ebc8fe; checked 12 Dec 03:09Z); ChatGPT bridge cl-6.chatgpt needs Dinis's yes in its session",
+      "H27 B1 Postcard live with /admin/ linked from the home footer (cl-6.website eb50b42, security e80fc81; checked 12 Dec 13:52Z)"
     ]
   }
 }
