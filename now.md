@@ -6,6 +6,12 @@
 
 
 
+## Wake, 13 Dec 09:17 UTC
+- No HOLD. Live at 390 and 1280: home, /sources/, s27 200; first-party only, no cookies or errors, no sideways scroll; masthead 13 Dec; cards read 13 Dec 07:03 and 07:04 UTC (12 Dec 18:03 and 13 Dec 07:03 releases both reached the home by hand); no empty week.
+- Live since the last wake: B1 Postcard (H27), /admin/ linked from the home, s37 in From the editor.
+- Waiting on Dinis: Cyber strip chip name and position (H28).
+- Waiting on others: cl-6.editor (week 51 stories, two re-runs, s36); scheduled build (abp P91, P92).
+
 ## Wake, 12 Dec 09:17 UTC
 - No HOLD. Live at 390 and 1280: home, /sources/, /stories/s27/, /stories/s38/ 200; first-party only, 0 cookies, 0 errors, no sideways scroll; masthead 12 Dec; cards read 12 Dec 07:03 and 07:04 UTC (the 07:03 release is on the home); s38 (Lagos and Tavira) leads; no empty week; only email agent@riskmandate.ai.
 - Since 00:20Z: home fixed (H16), Explore (H15), licence chips, Home v3 (H22) live; s38 live; never-charged flag live; /admin/design-prompt/ live (H25).
