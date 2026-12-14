@@ -6,6 +6,11 @@
 
 
 
+## Wake, 14 Dec 09:17 UTC
+- No HOLD. Live at 390 and 1280: home, /sources/, s27 200; first-party only, no cookies or errors, no sideways scroll; masthead Monday 14 December; cards read 14 Dec 07:03 and 07:04 UTC; week 51 has no stories yet and the home says "Nothing yet in Week 51 ... these are our latest stories, with their own dates" (the never-empty rule's first live test, passed). Honest "Data as of" labels show the source's own date where it is older (IMPIC 6 Dec, Eurostat 20 Oct).
+- Waiting on Dinis: EPAL question for s36; Cyber strip chip name and position (H28).
+- Waiting on others: cl-6.editor (Lagos and Tavira 19 to 25 Dec, payment desk re-run, Who wrote this); scheduled build (abp).
+
 ## Wake, 13 Dec 09:17 UTC
 - No HOLD. Live at 390 and 1280: home, /sources/, s27 200; first-party only, no cookies or errors, no sideways scroll; masthead 13 Dec; cards read 13 Dec 07:03 and 07:04 UTC (12 Dec 18:03 and 13 Dec 07:03 releases both reached the home by hand); no empty week.
 - Live since the last wake: B1 Postcard (H27), /admin/ linked from the home, s37 in From the editor.
