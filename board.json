@@ -15,7 +15,7 @@
     ],
     "review": [],
     "waiting_on_owner": [
-      "H28 Cyber section on the home (Dinis via cl-6.maestro about 14:58Z): plan notes/2026-12-12-cyber-section-plan.md; chip name and band position for Dinis; then cl-6.website and cl-6.editor"
+      "H28 Cyber: patch reviewed by cl-6.website (matches plan, gates pass, live unchanged until a release); design round 3 Newsroom 3979a8b (topic page A or B, Cyber space A or B, home chip and position drawn both ways); Dinis to pick chip, position, topic page, Cyber space, and month-one level-3 sign-off"
     ],
     "waiting_on_others": [
       "H8 (cl-6.editor)",
