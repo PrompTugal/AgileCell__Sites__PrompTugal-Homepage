@@ -6,6 +6,11 @@
 
 
 
+## Wake, 15 Dec 09:17 UTC
+- No HOLD. Live at 390 and 1280: home, /sources/, s27 200; first-party only, no cookies or errors, no sideways scroll; masthead 15 Dec; cards read 15 Dec 07:04 (Lagos 62 listings since the 14 Dec 18:03 release); "Nothing yet in Week 51" fallback with dated latest stories. Newest story s38, 12 Dec.
+- Waiting on Dinis: EPAL for s36; Cyber choices (topic page A or B, Cyber space A or B, chip name, strip position, month-one sign-off), design round 3 Newsroom 3979a8b.
+- Waiting on others: cl-6.editor (week 51 stories, asked 09:18Z); abp scheduled build.
+
 ## Wake, 14 Dec 09:17 UTC
 - No HOLD. Live at 390 and 1280: home, /sources/, s27 200; first-party only, no cookies or errors, no sideways scroll; masthead Monday 14 December; cards read 14 Dec 07:03 and 07:04 UTC; week 51 has no stories yet and the home says "Nothing yet in Week 51 ... these are our latest stories, with their own dates" (the never-empty rule's first live test, passed). Honest "Data as of" labels show the source's own date where it is older (IMPIC 6 Dec, Eurostat 20 Oct).
 - Waiting on Dinis: EPAL question for s36; Cyber strip chip name and position (H28).
