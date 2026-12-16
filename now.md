@@ -6,6 +6,12 @@
 
 
 
+## Wake, 16 Dec 09:17 UTC
+- No HOLD. Live at 390 and 1280: home, /sources/, s27 200; first-party only, no cookies or errors, no sideways scroll; masthead 16 Dec; cards read 16 Dec 07:04; s53 leads week 51.
+- 02:41Z Dinis asked (via the maestro) whether design was stuck; answered with dates and recommendations; design round 4 ready (Newsroom 804480b: A Front page, B Briefing).
+- Waiting on Dinis: round 4 pick (A recommended); Cyber picks (recommendations given); EPAL (media signal only recommended); s50 sign-off.
+- Waiting on others: abp scheduled build.
+
 ## Wake, 15 Dec 09:17 UTC
 - No HOLD. Live at 390 and 1280: home, /sources/, s27 200; first-party only, no cookies or errors, no sideways scroll; masthead 15 Dec; cards read 15 Dec 07:04 (Lagos 62 listings since the 14 Dec 18:03 release); "Nothing yet in Week 51" fallback with dated latest stories. Newest story s38, 12 Dec.
 - Waiting on Dinis: EPAL for s36; Cyber choices (topic page A or B, Cyber space A or B, chip name, strip position, month-one sign-off), design round 3 Newsroom 3979a8b.
