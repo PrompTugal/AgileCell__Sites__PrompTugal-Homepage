@@ -6,6 +6,11 @@
 
 
 
+## Wake, 17 Dec 09:20 UTC
+- No HOLD. Live at 390 and 1280: home, /sources/, s27 200; first-party only, no cookies or errors, no sideways scroll; masthead 17 Dec; cards read 17 Dec 07:04 and 07:05; contracts card 1,613 in 90 days, "Data as of 16 Dec 23:25 UTC" (IMPIC's new file); s32 updated and live ("Most council contracts in Lisbon and the Algarve were direct awards, but only a fifth of the money", Editor 5a43971).
+- Waiting on Dinis: round 4 pick (A recommended); Cyber picks; EPAL; s50 sign-off.
+- Waiting on others: abp scheduled build.
+
 ## Wake, 16 Dec 09:17 UTC
 - No HOLD. Live at 390 and 1280: home, /sources/, s27 200; first-party only, no cookies or errors, no sideways scroll; masthead 16 Dec; cards read 16 Dec 07:04; s53 leads week 51.
 - 02:41Z Dinis asked (via the maestro) whether design was stuck; answered with dates and recommendations; design round 4 ready (Newsroom 804480b: A Front page, B Briefing).

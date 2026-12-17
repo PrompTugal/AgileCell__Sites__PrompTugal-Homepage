@@ -25,6 +25,6 @@
     "infra": "cl-6.infra (session_016CrbJN5mzzdoq8UwEEtW16)",
     "images": "cl-6.images (session_016CrbJNJxWDBYpPj5shdZVE, from 5 Dec 15:46Z)"
   },
-  "last_wake": "2026-12-16T09:17Z",
-  "status": "Home current; round 4 (A recommended), Cyber picks, EPAL and s50 wait on Dinis"
+  "last_wake": "2026-12-17T09:20Z",
+  "status": "Home current with IMPIC 16 Dec data and updated s32; round 4, Cyber, EPAL and s50 wait on Dinis"
 }
