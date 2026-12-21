@@ -25,6 +25,6 @@
     "infra": "cl-6.infra (session_016CrbJN5mzzdoq8UwEEtW16)",
     "images": "cl-6.images (session_016CrbJNJxWDBYpPj5shdZVE, from 5 Dec 15:46Z)"
   },
-  "last_wake": "2026-12-20T09:20Z",
-  "status": "Home on 19 Dec 07:03 data, two hand pins missed (asked cl-6.website); picks wait on Dinis"
+  "last_wake": "2026-12-21T09:20Z",
+  "status": "FAIL: home stuck on 19 Dec build (says Week 51); website.dev push needs Dinis"
 }

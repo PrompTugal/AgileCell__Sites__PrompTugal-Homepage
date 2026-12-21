@@ -191,3 +191,4 @@
 - 16 Dec 09:17 UTC wake: no HOLD; live checks pass on the 07:03 release; s53 leads week 51. Round 4, Cyber picks, EPAL and s50 wait on Dinis.
 - 17 Dec 09:20 UTC wake: no HOLD; live checks pass; IMPIC's 16 Dec file on the home (1,613 contracts, data as of 16 Dec 23:25 UTC); s32 updated and live. Round 4, Cyber picks, EPAL and s50 wait on Dinis.
 - 20 Dec 09:20 UTC wake: live checks pass, but the home missed the 19 Dec 18:03 and 20 Dec 07:03 hand pin moves (still on 19 Dec 07:03; honest, under 36 h until about 19:00Z). Asked cl-6.website to move the pin today and for news on the scheduled build.
+- 21 Dec 09:20 UTC wake: FAIL on freshness: the home is the 19 Dec build, about 50 h old with no Data as of label, and says Week 51 though week 52 began. Blocked on Dinis approving cl-6.website.dev's push. Raised with the maestro.

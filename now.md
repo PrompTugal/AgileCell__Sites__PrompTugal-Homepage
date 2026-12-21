@@ -6,6 +6,10 @@
 
 
 
+## Wake, 21 Dec 09:20 UTC
+- No HOLD. Pages 200 at 390 and 1280, first-party only, no cookies or errors, no sideways scroll. FAIL on freshness: the home is the 19 Dec build (masthead Saturday 19 December, cards read 19 Dec 07:03), about 50 h old, no "Data as of" label; and it says "This week so far · Week 51" though week 52 began today. Cause: cl-6.website.dev's push to dev is refused by its session's permission guard since 19 Dec evening; only Dinis can approve it (https://claude.ai/code/session_016CrbJNKnbndw5U5FoF2kYE). Releases waiting: 19 Dec 18:03 to 21 Dec 07:03, including IMPIC's 1,713-contract file.
+- Waiting on Dinis also: round 4 (A recommended), Cyber picks, EPAL, s50 sign-off; abp scheduled build.
+
 ## Wake, 17 Dec 09:20 UTC
 - No HOLD. Live at 390 and 1280: home, /sources/, s27 200; first-party only, no cookies or errors, no sideways scroll; masthead 17 Dec; cards read 17 Dec 07:04 and 07:05; contracts card 1,613 in 90 days, "Data as of 16 Dec 23:25 UTC" (IMPIC's new file); s32 updated and live ("Most council contracts in Lisbon and the Algarve were direct awards, but only a fifth of the money", Editor 5a43971).
 - Waiting on Dinis: round 4 pick (A recommended); Cyber picks; EPAL; s50 sign-off.
